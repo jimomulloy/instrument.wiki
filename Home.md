@@ -8,6 +8,8 @@ Lives in South London with wife and kids.
 
 More CV info here: [Linkedln](https://www.linkedin.com/in/jim-o-mulloy/)
 
+email: jimomulloy@gmail.com
+
 ### Goals 
 
 I am seeking a new role as a Software Engineer preferably with an emphasis on modern Java Enterprise development and AWS cloud deployment.
