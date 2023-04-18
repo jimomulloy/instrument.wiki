@@ -20,8 +20,9 @@ This also gives me the opportunity to work, beyond any specific business constra
 
 To this end I have been working on this so called "**instrument**" project - as described in the pages below.
 
-I hope this provides some sort of demonstration to any potential employers of my ongoing interest and skills in the field of Java development.
+I hope this provides any potential employers with some sort of demonstration of my ongoing interests and skills in the field of Java development.
 
-Web demo here: [The Instrument App](https://www.instrumentamp.co.uk/)
+
+"**Instrument App**" Web demo here: [The Instrument App](https://www.instrumentamp.co.uk/)
 
 
