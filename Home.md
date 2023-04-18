@@ -23,6 +23,6 @@ To this end I have been working on this so called "**instrument**" project - as 
 I hope this provides any potential employers with some sort of demonstration of my ongoing interests and skills in the field of Java development.
 
 
-"**Instrument App**" Web demo here: [The Instrument App](https://www.instrumentamp.co.uk/)
+"**Instrument App**" Web demo here: [The Instrument App](https://www.instrumentamp.co.uk/) 
 
 
