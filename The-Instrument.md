@@ -35,15 +35,15 @@ High level view of Process flow through System modules
 * Monitor 
     * Visor
 * Control
-** Coordinator
+    * Coordinator
 * Perception
-** Hearing
+    * Hearing
 * Cognition
-** Cortex
+    * Cortex
 * Actuation
-** Voice
+    * Voice
 * Workspace
-** Atlas
+    * Atlas
 * Store
 
 ## Component Functions
