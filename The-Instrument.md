@@ -32,8 +32,8 @@ High level view of Process flow through System modules
 ![InstrumentSystemFlow drawio](https://user-images.githubusercontent.com/2285093/234255093-b384691c-bc0a-4bec-b3e5-9a1fe348c890.png)
 
 
-* Monitor
-** Visor
+* Monitor 
+    * Visor
 * Control
 ** Coordinator
 * Perception
