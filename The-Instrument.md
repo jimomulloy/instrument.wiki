@@ -12,7 +12,7 @@
 
 ## System Modules
 
-![Block Diagram]([[https://github.com/jimomulloy/instrument/blob/main/images/instrumentblocks.drawio.png|alt=instrumentblocks]])
+![Block Diagram]([[https://raw.github.com/jimomulloy/instrument/images/instrumentblocks.drawio.png|alt=instrumentblocks]])
 
 * Monitor
 * Control
