@@ -31,6 +31,11 @@ High level view of Process flow through System modules
 
 ![InstrumentSystemFlow drawio](https://user-images.githubusercontent.com/2285093/234255093-b384691c-bc0a-4bec-b3e5-9a1fe348c890.png)
 
+* Hearing
+* Cortex
+* Workspace
+* Actuation
+* Store
 
 ## Component Functions
 
@@ -41,7 +46,6 @@ Summary description of the function of the main components in each sub system mo
 
 * Hearing
 * Cortex
-* Cells
-* Voice
 * Workspace
+* Actuation
 * Store
