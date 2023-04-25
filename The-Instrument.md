@@ -12,7 +12,7 @@
 
 ## System Modules
 
-![Block Diagram]([[../../blob/main/images/instrumentblocks.drawio.png?raw=true]])
+![instrumentblocks drawio](https://user-images.githubusercontent.com/2285093/234254733-55b78d61-4775-4da7-9243-c2b86f83650b.png)
 
 * Monitor
 * Control
