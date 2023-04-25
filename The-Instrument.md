@@ -38,3 +38,10 @@ Summary description of the function of the main components in each sub system mo
 
 ![InstrumentComponents drawio](https://user-images.githubusercontent.com/2285093/234255193-8721a643-b0fe-4e77-a650-b9459880ab8b.png)
 
+
+* Hearing
+* Cortex
+* Cells
+* Voice
+* Workspace
+* Store
