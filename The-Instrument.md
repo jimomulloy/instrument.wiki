@@ -2,17 +2,11 @@
 
 # Table of Contents
 1. [Introduction](#Introduction)
+2. [Design](#Design)
 
 # Introduction
 
-
-```mermaid
-flowchart LR
-    A[Hard edge] -->|Link text| B(Round edge)
-    B --> C{Decision}
-    C -->|One| D[Result one]
-    C -->|Two| E[Result two]
-```
+# Design
 
 ```mermaid
 graph TD;
