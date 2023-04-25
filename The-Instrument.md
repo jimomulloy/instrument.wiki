@@ -19,7 +19,7 @@ Top level block diagram view of Subsystem modules:
 * Monitor
 * Control
 * Perception
-* Cortex
+* Cognition
 * Actuation
 * Workspace
 * Store
@@ -31,10 +31,19 @@ High level view of Process flow through System modules
 
 ![InstrumentSystemFlow drawio](https://user-images.githubusercontent.com/2285093/234255093-b384691c-bc0a-4bec-b3e5-9a1fe348c890.png)
 
-* Hearing
-* Cortex
-* Workspace
+
+* Monitor
+** Visor
+* Control
+** Coordinator
+* Perception
+** Hearing
+* Cognition
+** Cortex
 * Actuation
+** Voice
+* Workspace
+** Atlas
 * Store
 
 ## Component Functions
