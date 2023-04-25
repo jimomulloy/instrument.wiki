@@ -54,71 +54,118 @@ Summary description of the function of the main components in each sub system mo
 
 
 * Hearing
+
 File Audio Input 
+
 Microphone Audio Input 
+
 Audio Calibration
+
 Audio Format Convert
+
 Audio Input Stream
+
 Audio Process Dispatcher
+
 Audio Feature  Processor
+
 Audio Feature Frames
+
 Audio Event Source Processors
 
+
 * Cortex
+
 
 Control Layer
 
 Weaver
+
 Generator
+
 Processor Cells
+
 
 Input Layer
 
 Source Input
 
+
 Differention Layer
 
 ConstantQ
+
 Source Input
+
 Beat Detect
+
 YIN
+
 Cepstrum
+
 Percussion
+
 FFT PitchDetect
+
 MFCC
+
 SpectralPeaks
+
 SACF
+
 Chroma
+
 Peak Detect
+
 HPS
+
 Onset Detect
+
 
 Integration Layer
 
 Integrate
+
+
+Derivatrion Layer
+
 Notate
+
 
 Synthesis Layer
 
 Synthesis
 
+
 Output Layer
 
 Sink Output
 
+
 * Workspace
 
 Atlas
+
 Instrument Session Manager
+
 ToneMap
+
 ToneTimeFrame
+
 PitchSet
+
 TimeSet
+
 NoteListElement
+
 ChordListElement
+
 ChordNote
+
 NoteTimbre
+
 ToneSynthesiser
+
 NoteTracker
 
 
@@ -126,17 +173,27 @@ NoteTracker
 * Actuation
 
 Voice
+
 MIDI Synthesis
+
 Audio Synthesis
+
 Audio ReSynthesis
+
 MIDI File Write
+
 Audio File Write
+
 MIDI Multi Track Player
+
 Audio Player
+
 
 * Store
 
 Configuration Files
+
 Media Files
+
 ObjectDB
 
