@@ -6,17 +6,27 @@
 
 # Introduction
 
-The "Instrument" is a project to develop a Java based application system based on a general purpose Signal Processing engine. In the first instance this platform now provides a framework for the implementation of a Music Information Processing application. 
+The "Instrument" is a project to develop a Java based application system based on a general purpose Signal Processing engine. In the first instance this platform provides a framework for the implementation of a Music Information Processing application. 
 
-An Audio waveform data stream is fed in and analysed in multiple dimensions to extract useful feature data sets. A layered network of dynamic time based processing units derives, integrates and aggregates an internal data model of musical information, ("ToneMaps",) including Harmonic, Melodic and Rhythmic, time based data. A continuous pipeline follows this stream and uses the model to generate and synthesise Musical artefacts for output, storage and feedback. 
+The purpose of my doing this "side" project was to:
+* Strengthen and update my core Java skills as a calling card to employers (hopefully you!)
+* Be a fun and playful creative exercise to provide really useful tools to support my hobby as an experimental musician and film artist.
+(spotify and youtube lineks here)
 
-The overall design pattern of "perception, "thought" and "action" playfully models that of the "body/mind". 
-
-The modular approach allows for the delivery of alternative client implementations on top of the core engine. These include; Desktop, (Java packaged as cross-platform installable,) Command line batch and Cloud service using AWS Lambda functions. For the latter case a separate project, (please see ,) provides a "React" based web app which can be used to access the "Instrument" Cloud Service on AWS.
+The work is based on ideas and techniques that I have taken from MANY wonderful insights from the rich field of "MIR" research and practice.
+I have also derived and built on many examples of Java sign processing code from here on Github and beyond. Please see Credits section below, but most of all I must credit "Meinard Muller" for his great and unique text book  "Fundamentals of Music processing" (amaos link) and also the developers of the Java project "Tarsos" which I have used as the core library for Java audio signal processing. (github link)
 
 # Design
 
 ## Summary
+
+The overall design pattern of "perception, "thought" and "action" playfully models that of the animal "body/mind". 
+
+Signal input in the form of an Audio waveform based stream of data samples is read in and analysed in multiple dimensions to extract useful features as sets of data. A layered network of dynamic time based processing units derives, integrates and aggregates an internal data model of musical information, ("ToneMaps",) including Harmonic, Melodic and Rhythmic, time based data. A continuous pipeline follows this stream and uses the model to generate and synthesise Musical artefacts for output, storage and even feedback. 
+
+A modular approach allows for the delivery of alternative client implementations on top of the core engine. These include; Desktop, (Java packaged as cross-platform installable,) Command line batch and Cloud service using AWS Lambda functions. For the latter case a separate project, (please see ,) provides a "React" based web app which can be used to access the "Instrument" Cloud Service on AWS.
+
+All aspects of the system are fully configured with reusable and extermalised key/value property files. The system can be monitored and controlled through a rich UI on the desktop or in a more simple, one-shot mode on command line or through the web app browser UI. 
 
 ## Modules
 
