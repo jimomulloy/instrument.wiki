@@ -27,7 +27,7 @@ All aspects of the system are fully configured with reusable and externalised ke
 
 ## Modules
 
-###Top level block diagram view of Subsystem modules:
+### Top level block diagram view of Subsystem modules:
 
 ![instrumentblocks drawio](https://user-images.githubusercontent.com/2285093/234254733-55b78d61-4775-4da7-9243-c2b86f83650b.png)
 
@@ -39,7 +39,7 @@ All aspects of the system are fully configured with reusable and externalised ke
 * Workspace
 * Store
 
-###Instrument Application System - Maven modules as implemented:
+### Instrument Application System - Maven modules as implemented:
 
 ![InstrumentModules drawio](https://github.com/jimomulloy/instrument/assets/2285093/3d9f97e6-cdbb-43bd-bb34-b0564e4d568d)
 
