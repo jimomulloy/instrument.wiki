@@ -10,11 +10,10 @@ The "Instrument" is a project to develop a Java based application system based o
 
 The purpose of my doing this "side" project was to:
 * Strengthen and update my core Java skills as a calling card to employers (hopefully you!)
-* Be a fun and playful creative exercise to provide really useful tools to support my hobby as an experimental musician and film artist.
+* Be a fun and playful creative exercise to provide really useful tools to support my hobby as an experimental musician and film artist as this gives me joy.
 (spotify and youtube lineks here)
 
-The work is based on ideas and techniques that I have taken from MANY wonderful insights from the rich field of "MIR" research and practice.
-I have also derived and built on many examples of Java sign processing code from here on Github and beyond. Please see Credits section below, but most of all I must credit "Meinard Muller" for his great and unique text book  "Fundamentals of Music processing" (amaos link) and also the developers of the Java project "Tarsos" which I have used as the core library for Java audio signal processing. (github link)
+The work is based on ideas and techniques that I have taken from MANY wonderful insights from the rich field of "MIR" research and practice. I have also derived and built on many examples of Java sign processing code from here on Github and beyond. Please see Credits section below, but most of all I must credit "Meinard Muller" for his great and unique text book  "Fundamentals of Music processing" (amaos link) and also the developers of the Java project "Tarsos" which I have used as the core library for Java audio signal processing. (github link)
 
 # Design
 
