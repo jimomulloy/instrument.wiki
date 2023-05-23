@@ -1,5 +1,3 @@
-``# UNDER CONSTRUCTION !! ``
-
 # Table of Contents
 1. [Introduction](#Introduction)
 2. [Design](#Design)
@@ -9,11 +7,11 @@
 The "Instrument" is a project to develop a Java based application system based on a general purpose Signal Processing engine. In the first instance this platform provides a framework for the implementation of a Music Information Processing application. 
 
 The purpose of my doing this "side" project was to:
-* Strengthen and update my core Java skills as a calling card to employers (hopefully you!)
+* Strengthen and update my core Java skills as a calling card to employers, (hopefully you!)
 * Be a fun and playful creative exercise to provide really useful tools to support my hobby as an experimental musician and film artist as this gives me joy.
-(spotify and youtube lineks here)
+([Spotify](https://open.spotify.com/artist/0q6YXdTHAKSurxHEoAxbDm?si=alkeorFsRVSHRuE1dqLCqw) and [YouTube](https://www.youtube.com/channel/UCC1zuBMO0TDeicMlU1xzCZA))
 
-The work is based on ideas and techniques that I have taken from MANY wonderful insights from the rich field of "MIR" research and practice. I have also derived and built on many examples of Java sign processing code from here on Github and beyond. Please see Credits section below, but most of all I must credit "Meinard Muller" for his great and unique text book  "Fundamentals of Music processing" (amaos link) and also the developers of the Java project "Tarsos" which I have used as the core library for Java audio signal processing. (github link)
+The work is based on ideas and techniques that I have taken from the MANY wonderful insights in the rich field of "MIR" research and practice. I have also derived and built on many examples of Java signal processing code from here on Github and beyond. Please see Credits section below, but most of all I must credit "Meinard Muller" for his great and unique text book, "Fundamentals of Music processing" ([Amazon Books](https://www.amazon.co.uk/Fundamentals-Music-Processing-Algorithms-Applications/dp/3319357654/ref=sxts_rp_s_1_0?content-id=amzn1.sym.07198d44-a16f-4503-b71e-3f4c67470a0f%3Aamzn1.sym.07198d44-a16f-4503-b71e-3f4c67470a0f&crid=NBI9Y2UQQ7QS&cv_ct_cx=fundamentals+of+music+processing&keywords=fundamentals+of+music+processing&pd_rd_i=3319357654&pd_rd_r=24499a8c-5353-43e8-888c-b3085bd81b92&pd_rd_w=G3ide&pd_rd_wg=25G1C&pf_rd_p=07198d44-a16f-4503-b71e-3f4c67470a0f&pf_rd_r=1B9S6KSZG2MRASWSXJ6R&qid=1684838823&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=fundamentals+of+music+processing%2Caps%2C83&sr=1-1-1890b328-3a40-4864-baa0-a8eddba1bf6a)amaos link) and also the developers of the Java project, "Tarsos" which I have used as the core library for Java audio signal processing. ([Tarsos on Github](https://github.com/JorenSix/Tarsos)github link)
 
 # Design
 
@@ -21,11 +19,11 @@ The work is based on ideas and techniques that I have taken from MANY wonderful 
 
 The overall design pattern of "perception, "thought" and "action" playfully models that of the animal "body/mind". 
 
-Signal input in the form of an Audio waveform based stream of data samples is read in and analysed in multiple dimensions to extract useful features as sets of data. A layered network of dynamic time based processing units derives, integrates and aggregates an internal data model of musical information, ("ToneMaps",) including Harmonic, Melodic and Rhythmic, time based data. A continuous pipeline follows this stream and uses the model to generate and synthesise Musical artefacts for output, storage and even feedback. 
+Signal input in the form of an Audio waveform based stream of data samples is read in and analysed in multiple dimensions to extract useful musical sound  related features. A layered network of dynamic time based processing units derives, integrates and aggregates an internal data model of musical information, ("ToneMaps",) including Harmonic, Melodic and Rhythmic, time based data. A continuous pipeline follows this stream and uses the model to generate and synthesise Musical artefacts for output playback, storage and even feedback. 
 
-A modular approach allows for the delivery of alternative client implementations on top of the core engine. These include; Desktop, (Java packaged as cross-platform installable,) Command line batch and Cloud service using AWS Lambda functions. For the latter case a separate project, (please see ,) provides a "React" based web app which can be used to access the "Instrument" Cloud Service on AWS.
+A modular approach allows for the delivery of alternative client implementations on top of the core engine. These include; Desktop, (Java packaged as cross-platform installable,) Command line batch and Cloud service using AWS Lambda functions. For the latter case a separate project, (please see, [instrumentamper on github](https://github.com/jimomulloy/instrumentamper)) provides a "React" based web app which can be used to access the "Instrument" Cloud Service on AWS.
 
-All aspects of the system are fully configured with reusable and extermalised key/value property files. The system can be monitored and controlled through a rich UI on the desktop or in a more simple, one-shot mode on command line or through the web app browser UI. 
+All aspects of the system are fully configured with reusable and externalised key/value property files. The system can be monitored and controlled through a rich UI on the desktop or in a more simple, one-shot mode on command line or through the web app browser UI. 
 
 ## Modules
 
