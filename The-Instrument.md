@@ -6,6 +6,14 @@
 
 # Introduction
 
+The "Instrument" is a project to develop a Java based application system based on a general purpose Signal Processing engine. In the first instance this platform now provides a framework for the implementation of a Music Information Processing application. 
+
+An Audio waveform data stream is fed in and analysed in multiple dimensions to extract useful feature data sets. A layered network of dynamic time based processing units derives, integrates and aggregates an internal data model of musical information, ("ToneMaps",) including Harmonic, Melodic and Rhythmic, time based data. A continuous pipeline follows this stream and uses the model to generate and synthesise Musical artefacts for output, storage and feedback. 
+
+The overall design pattern of "perception, "thought" and "action" playfully models that of the "body/mind". 
+
+The modular approach allows for the delivery of alternative client implementations on top of the core engine. These include; Desktop, (Java packaged as cross-platform installable,) Command line batch and Cloud service using AWS Lambda functions. For the latter case a separate project, (please see ,) provides a "React" based web app which can be used to access the "Instrument" Cloud Service on AWS.
+
 # Design
 
 ## Summary
