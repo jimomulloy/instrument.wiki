@@ -40,6 +40,7 @@ Top level block diagram view of Subsystem modules:
 * Store
 
 
+images/InstrumentModules.drawio.png
 ## Process Flow
 
 High level view of Process flow through System modules
