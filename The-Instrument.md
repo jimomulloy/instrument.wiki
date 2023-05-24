@@ -71,14 +71,14 @@ System Coordination control functions.
 * **Hearing**
 * **Voice**
 
-#### Perception
+### Perception
 package: jomu.instrument.perception
 
 Input and pre-processing of external signal sources, including;
 
 **Hearing** component processes Audio signals as sampled sound wave form data from file or microphone source.
 
-#### Cognition
+### Cognition
 package: jomu.instrument.cognition
 
 Internal data processing.
@@ -91,14 +91,14 @@ Each **Cell** of contains a specialised instance of a Processor that acts on the
 
 Processors update internal model state through the **Workspace** API.
 
-#### Actuation
+### Actuation
 package: jomu.instrument.actuation
 
 Pre processing and output from the results of the internal data processing.
 
 **Voice** component processes internal data model and produces Audio and Midi output through sound players and as file. 
 
-#### Workspace
+### Workspace
 package: jomu.instrument.workspace
 
 Data model for processed data.
@@ -107,7 +107,7 @@ Data model for processed data.
 
 * InstrumentSessionManager component contains status information for the current user session and processing runs.
 
-#### Store
+### Store
 package: jomu.instrument.storage
 
 Data store for managing persistence of processed data.
