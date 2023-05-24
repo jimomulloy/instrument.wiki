@@ -31,10 +31,47 @@ All aspects of the system are fully configured with reusable and externalised ke
 
 ![instrumentblocks drawio](https://user-images.githubusercontent.com/2285093/234254733-55b78d61-4775-4da7-9243-c2b86f83650b.png)
 
+* Instrument
+Main application container, and root boot and application lifecycle control.
+Organ API - common base API for system modules
+Instrument API - Main root container and lifecycle manager.
+Manages lifecycle of: 
+* Controller
+* Storage
+* Workspace
+* Console
+* Coordinator
+
+package: jomu.instrument
+
 * Monitor
+User interface for monitoring and application control functions.
+Console API 
+Visor API that defines the user interface.
+
+package: jomu.instrument.monitor
+
 * Control
+System Coordination control functions.
+Controller API manages system parameters using ParameterManager API
+Coordinator API manages lifeccyel of :
+
+package: jomu.instrument.control
+
 * Perception
+Input and pre processing of external signal sources
+Audio sampled sound wave form data from file or microphone source.
+Visor API for UI.
+package: jomu.instrument.monitor
+
 * Cognition
+Internal data processing.
+Dynamioc multi leyar network of temrpal sterams .
+Iner wht datmdo in workspace as below
+Audio sampled sound wave form data from file or microphone source.
+Visor API for UI.
+package: jomu.instrument.monitor
+
 * Actuation
 * Workspace
 * Store
