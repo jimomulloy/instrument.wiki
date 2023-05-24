@@ -92,22 +92,24 @@ Each **Cell** of contains a specialised instance of a Processor that acts on the
 Processors update internal model state through the **Workspace** API.
 
 #### Actuation
+package: jomu.instrument.actuation
+
 Pre processing and output from the results of the internal data processing.
 
 **Voice** component processes internal data model and produces Audio and Midi output through sound players and as file. 
 
-package: jomu.instrument.actuation
-
 #### Workspace
+package: jomu.instrument.workspace
+
 Data model for processed data.
 
 **Atlas** component contains collections of **ToneMap** components that encapsulate dimensions of data from the processing streams.
 
 * InstrumentSessionManager component contains status information for the current user session and processing runs.
 
-package: jomu.instrument.workspace
-
 #### Store
+package: jomu.instrument.storage
+
 Data store for managing persistence of processed data.
 
 **Storage** component manages:
@@ -115,8 +117,6 @@ Data store for managing persistence of processed data.
 * **ObectStore**
 * **FrameStore**
 * **InstrumentStoreService**
-
-package: jomu.instrument.storage
 
 
 ### Instrument Application System - Maven modules as implemented:
