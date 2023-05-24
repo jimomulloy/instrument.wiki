@@ -33,53 +33,72 @@ All aspects of the system are fully configured with reusable and externalised ke
 
 #### Instrument
 Main application container, and root boot and application lifecycle control.
-Organ API - common base API for system modules
-Instrument component - Main root container and lifecycle manager.
+**Organ** API - common base API for system modules
+**Instrument** component - Main root container and lifecycle manager.
 Manages lifecycle of: 
-* Controller
-* Storage
-* Workspace
-* Console
-* Coordinator
+* **Controller**
+* **Storage**
+* **Workspace**
+* **Console**
+* **Coordinator**
 
 package: jomu.instrument
 
 #### Monitor
 User interface for monitoring and application control functions.
-Console component manages lifecyle of:
-* Visor API defines user interface.
+**Console** component manages lifecyle of:
+* **Visor** API defines user interface.
 
 package: jomu.instrument.monitor
 
 #### Control
 System Coordination control functions.
-Controller API manages lifecycle of:
-* ParameterManager
-Coordinator API manages lifecycle of:
-* Cortex
-* Hearing
-* Voice
+**Controller** API manages lifecycle of:
+* **ParameterManager**
+
+**Coordinator** API manages lifecycle of:
+* **Cortex**
+* **Hearing**
+* **Voice**
 
 package: jomu.instrument.control
 
 #### Perception
-Input and pre processing of external signal sources, including;
-* Hearing component processes Audio signals as sampled sound wave form data from file or microphone source.
+Input and pre-processing of external signal sources, including;
+**Hearing** component processes Audio signals as sampled sound wave form data from file or microphone source.
 
 package: jomu.instrument.perception
 
 #### Cognition
 Internal data processing.
 Dynamic multi-layer network of Processing Cells.
-** Cortex component manages lifecyle of network of NuCell components.
+**Cortex** component manages lifecyle of network of **NuCell** components.
+Each **Cell** of contains a specialised instance of a Processor that acts on the items in the processing data stream.
+Processors update internal model state through the **Workspace** API.
 
 package: jomu.instrument.cognition
 
 #### Actuation
+Pre processing and output from the results of the internal data processing.
+**Voice** component processes internal data model and produces Audio and Midi output through sound players and as file. 
+
+package: jomu.instrument.actuation
 
 #### Workspace
+Data model for processed data.
+**Atlas** component contains collections of **ToneMap** components that encapsulate dimensions of data from the processing streams.
+* InstrumentSessionManager component contains status information for the current user session and processing runs.
+
+package: jomu.instrument.workspace
 
 #### Store
+Data store for managing persistence of processed data.
+**Storage** component manages:
+* **ObectStore**
+* **FrameStore**
+* **InstrumentStoreService**
+
+package: jomu.instrument.storage
 
 ### Instrument Application System - Maven modules as implemented:
 
