@@ -66,7 +66,7 @@ User interface for monitoring and application control functions.
 ### Control
 package: jomu.instrument.control
 
-System Coordination control functions.
+System Configuration control and process coordination functions.
 
 **Controller** API manages lifecycle of:
 
