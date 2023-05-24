@@ -31,7 +31,7 @@ All aspects of the system are fully configured with reusable and externalised ke
 
 ![instrumentblocks drawio](https://user-images.githubusercontent.com/2285093/234254733-55b78d61-4775-4da7-9243-c2b86f83650b.png)
 
-* Instrument
+#### Instrument
 Main application container, and root boot and application lifecycle control.
 Organ API - common base API for system modules
 Instrument component - Main root container and lifecycle manager.
@@ -44,14 +44,14 @@ Manages lifecycle of:
 
 package: jomu.instrument
 
-* Monitor
+#### Monitor
 User interface for monitoring and application control functions.
 Console component manages lifecyle of:
 * Visor API defines user interface.
 
 package: jomu.instrument.monitor
 
-* Control
+#### Control
 System Coordination control functions.
 Controller API manages lifecycle of:
 * ParameterManager
@@ -62,22 +62,24 @@ Coordinator API manages lifecycle of:
 
 package: jomu.instrument.control
 
-* Perception
+#### Perception
 Input and pre processing of external signal sources, including;
 * Hearing component processes Audio signals as sampled sound wave form data from file or microphone source.
 
 package: jomu.instrument.perception
 
-* Cognition
+#### Cognition
 Internal data processing.
 Dynamic multi-layer network of Processing Cells.
 ** Cortex component manages lifecyle of network of NuCell components.
 
 package: jomu.instrument.cognition
 
-* Actuation
-* Workspace
-* Store
+#### Actuation
+
+#### Workspace
+
+#### Store
 
 ### Instrument Application System - Maven modules as implemented:
 
