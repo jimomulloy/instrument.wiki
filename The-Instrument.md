@@ -17,7 +17,7 @@ The work is based on ideas and techniques that I have taken from the _many_ wond
 
 ## Summary
 
-The overall design pattern of "perception, "thought" and "action" playfully models that of the elements of the "body/mind" organism. 
+The overall design pattern of "perception, "thought" and "action" playfully models that of the elements of the "body/mind" as an organism. 
 
 Signal input in the form of an Audio waveform based stream of data samples is read in and analysed in multiple dimensions to extract useful musical sound  related features. A layered network of dynamic time based processing units derives, integrates and aggregates an internal data model of musical information, including harmonic, melodic and rhythmic features. A continuous processing pipeline manages a stream of data and builds a complex model that is used to generate and synthesise Musical artefacts for output via sound playback, storage and even feedback into the system. 
 
