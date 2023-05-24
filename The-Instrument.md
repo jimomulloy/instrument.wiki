@@ -31,7 +31,7 @@ All aspects of the system are fully configured with reusable and externalised ke
 
 ![instrumentblocks drawio](https://user-images.githubusercontent.com/2285093/234254733-55b78d61-4775-4da7-9243-c2b86f83650b.png)
 
-#### Instrument
+### Instrument
 Main application container, and root boot and application lifecycle control.
 
 **Organ** API - common base API for system modules
@@ -47,16 +47,18 @@ Manages lifecycle of:
 
 package: jomu.instrument
 
-#### Monitor
+### Monitor
+package: jomu.instrument.monitor
+
 User interface for monitoring and application control functions.
 
 **Console** component manages lifecyle of:
 
 * **Visor** API defines user interface.
 
-package: jomu.instrument.monitor
+### Control
+package: jomu.instrument.control
 
-#### Control
 System Coordination control functions.
 
 **Controller** API manages lifecycle of:
@@ -69,16 +71,16 @@ System Coordination control functions.
 * **Hearing**
 * **Voice**
 
-package: jomu.instrument.control
-
 #### Perception
+package: jomu.instrument.perception
+
 Input and pre-processing of external signal sources, including;
 
 **Hearing** component processes Audio signals as sampled sound wave form data from file or microphone source.
 
-package: jomu.instrument.perception
-
 #### Cognition
+package: jomu.instrument.cognition
+
 Internal data processing.
 
 Dynamic multi-layer network of Processing Cells.
@@ -88,8 +90,6 @@ Dynamic multi-layer network of Processing Cells.
 Each **Cell** of contains a specialised instance of a Processor that acts on the items in the processing data stream.
 
 Processors update internal model state through the **Workspace** API.
-
-package: jomu.instrument.cognition
 
 #### Actuation
 Pre processing and output from the results of the internal data processing.
