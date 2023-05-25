@@ -43,7 +43,7 @@ package: **jomu.instrument**
 
 Main application container, and root launch and lifecycle control.
 
-**Organ** API - Common base API for the organisation of system modules, composed as a hierarchy of interacting parts sharing a coordinated lifecycle.
+**Organ** API - Common base API for the organisation of system modules, composed as a hierarchy of interacting Component parts sharing a coordinated lifecycle.
 
 **Instrument** component - Main root container and lifecycle manager.
 
