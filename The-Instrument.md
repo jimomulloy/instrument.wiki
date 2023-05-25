@@ -151,16 +151,23 @@ High level view of Process flow through System modules
 ### Monitor 
 Contains components for managing User Interaction.
 
-####Visor
+#### Visor
 API for components to implement various forms of UI.
 For example implementation using Java SWING for Desktop application.
 Functions include:
 * Display various graphical Views of internal data from Workspace objects.
 * Provide controls to operate the system, e.g. load audio files,
 * Set values for system Configuration parameters.
-Control to trigger audio process thro the Coordinator API
+Control to trigger audio process through the Coordinator API
 
 * Control
+Contains API for components to implement various forms of UI.
+For example implementation using Java SWING for Desktop application.
+Functions include:
+* Display various graphical Views of internal data from Workspace objects.
+* Provide controls to operate the system, e.g. load audio files,
+* Set values for system Configuration parameters.
+Control to trigger audio process through the Coordinator API
     * Coordinator
 * Perception
     * Hearing
