@@ -215,7 +215,13 @@ Functions include:
 Contains components for handling output data processing depending on the forms of action as configured.
 
 #### Voice
+Component to manage Audio data output processing functions.
 
+Functions include:
+* Manage **MIDI** and **Audio** Wave Players.
+* Accept data frames from the **Cortex** **Sink** cell and generate MIDI data based on musical information in the **Workspace** data model for the given stream sequence data frame.
+* MIDI sub systems configured the **ParameterManager** including instrument channels, volume, beat timing and so on.
+* Write MIDI tracks to files on file system as configured.
 
 ### Workspace
    
