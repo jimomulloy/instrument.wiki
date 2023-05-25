@@ -348,6 +348,9 @@ Sink Output
 
 * Workspace
 
+
+![InstrumentWorkspaceModel drawio](https://github.com/jimomulloy/instrument/assets/2285093/4ddb3191-f2c5-4df2-ace5-e7e8618b0522)
+
 Atlas
 
 Instrument Session Manager
