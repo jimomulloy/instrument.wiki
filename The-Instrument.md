@@ -224,12 +224,30 @@ Functions include:
 * Write MIDI tracks to files on file system as configured.
 
 ### Workspace
-   
+Contains components for managing internal data model.
+  
 #### Atlas
+
+* Contains a **Map** of **ToneMap**s 
+* **ToneMap**s contain **ToneTimeFrames**s that contain **ToneMapElement**s and other items that encapsulate useful Musical information as extracted for each Audio stream by the ongoing processes in the **Cortex**  
+* Contains a **Map** of **ToneMap**s 
+
+#### InstrumentSessionManager
+
+* Component that contains status information for the current user session and processing runs.
 
 
 ### Store
+Contains components for managing access to persistent storage of data across the system.
 
+#### ObjectStorage
+API for components to implement various forms of persistent file data storage.
+For example, the implementation using local file system and MicroStream IO Desktop application.
+Or the implemention using S3 object store for the AWS Cloud service version.
+
+#### InstrumentStoreService
+API for components to implement various forms of persistent model data storage.
+For example, the implementation using local file system and MicroStream IO Desktop application.
 
 
 ## Component Functions
