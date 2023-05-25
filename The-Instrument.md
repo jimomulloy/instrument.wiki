@@ -92,11 +92,11 @@ Internal data processing.
 
 Dynamic multi-layer network of Processing Cells.
 
-**Cortex** component manages lifecyle of network of **NuCell** components.
+**Cortex** component manages lifecyle of the complex data model processing network composed of **NuCell** components.
 
-Each **Cell** of contains a specialised instance of a Processor that acts on the items in the processing data stream.
+Each **Cell** contains a specialised instance of a **Processor** that acts on the items in the data stream, including layers of Cells specific to the processing of Audio data streams.
 
-Processors update internal model state through the **Workspace** API.
+Processors update internal data model state through the **Workspace** API.
 
 ### Actuation
 package: **jomu.instrument.actuation**
