@@ -207,17 +207,20 @@ Functions include:
 * The network is composed of layers within which are groups of **Cell**s so allowing for a series of parallel and sequential processing events on data frames in the current, ongoing stream sequence from input **Source** to output **Sink**.
 * Each processor **Cell** accepts input on an asynchronous queue and processes data frame on its own dedicated **Thread**.
 * **AudioEventFeatures** for each **sequence** feed into the processes that gradually and in cooperation with each other, build a data mdoel intyhe **Workspace**
-* Within the **Workspace**, many varieties of **ToneMap**s and other data items are generated containing useful data by **deriving**, **integrating** and **synthesising** Musical information relating to 12 tone Pitch, Note, Tone, Rhythm, Chords, Beats and so on.
-
-For each such **frame** a signal is sent to the **Source** cell at the head of the processing network managed by the **Cortex** sub system with the **Cognition** module.
+* Within the **Workspace**, many varieties of **ToneMap**s and other data items are generated to contain data calculet byt th proewsews.
+* Useful musical information is created by **deriving**, **integrating** and **synthesising** Musical information relating to 12 tone Pitch, Note, Tone, Rhythm, Chords, Beats and so on.
+* A final **Sink** process sends a signal for each incoming frame stream **sequence** to the **Voice** component for subsequent output processing.
 
 ### Actuation
+Contains components for handling output data processing depending on the forms of action as configured.
 
 #### Voice
+
 
 ### Workspace
    
 #### Atlas
+
 
 ### Store
 
