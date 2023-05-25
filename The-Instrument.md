@@ -112,7 +112,7 @@ Data model for processed data.
 
 **Atlas** component contains collections of **ToneMap** components that encapsulate dimensions of data from the processing streams.
 
-* InstrumentSessionManager component contains status information for the current user session and processing runs.
+**InstrumentSessionManager** component contains status information for the current user session and processing runs.
 
 ### Store
 package: **jomu.instrument.storage**
