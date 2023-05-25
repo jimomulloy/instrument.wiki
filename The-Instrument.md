@@ -147,6 +147,10 @@ High level view of Process flow through System modules
 
 ![InstrumentSystemFlow drawio](https://user-images.githubusercontent.com/2285093/234255093-b384691c-bc0a-4bec-b3e5-9a1fe348c890.png)
 
+Audio Stream Processing Pipeline
+
+![InstrumentProcessingPipeline2 drawio](https://github.com/jimomulloy/instrument/assets/2285093/8de14388-0631-4fac-bc79-68a574145fb1)
+
 
 ### Monitor 
 Contains components for managing User Interaction.
