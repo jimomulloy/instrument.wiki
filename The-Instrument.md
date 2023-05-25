@@ -348,8 +348,8 @@ Sink Output
 
 * Workspace
 
+![InstrumentWorkspaceModel drawio (1)](https://github.com/jimomulloy/instrument/assets/2285093/15030f05-7dcd-4bf6-863d-10fa979c3296)
 
-![InstrumentWorkspaceModel drawio](https://github.com/jimomulloy/instrument/assets/2285093/4ddb3191-f2c5-4df2-ace5-e7e8618b0522)
 
 Atlas
 
