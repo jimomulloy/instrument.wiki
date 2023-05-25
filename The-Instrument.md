@@ -154,30 +154,63 @@ Contains components for managing User Interaction.
 #### Visor
 API for components to implement various forms of UI.
 For example implementation using Java SWING for Desktop application.
-Functions include:
-* Display various graphical Views of internal data from Workspace objects.
-* Provide controls to operate the system, e.g. load audio files,
-* Set values for system Configuration parameters.
-Control to trigger audio process through the Coordinator API
 
-* Control
-Contains API for components to implement various forms of UI.
-For example implementation using Java SWING for Desktop application.
 Functions include:
 * Display various graphical Views of internal data from Workspace objects.
 * Provide controls to operate the system, e.g. load audio files,
 * Set values for system Configuration parameters.
-Control to trigger audio process through the Coordinator API
-    * Coordinator
-* Perception
-    * Hearing
-* Cognition
-    * Cortex
-* Actuation
-    * Voice
-* Workspace
-    * Atlas
-* Store
+
+Flow:
+Provides controls to initiate Audio processing flow through the Coordinator API
+
+### Controller
+Contains components for managing and configuring system state.
+
+#### Cooordinator
+Component coordinates central processing actions 
+
+Functions include:
+* Initialise Audio processing sub systems
+* Set values for System Configuration parameters.
+
+Flow:
+Start Audio processing stream through **Hearing** component 
+
+### Perception
+Contains components for handling external system signal input and pre-processing.
+
+#### Hearing
+Component manages input processing of Audio data.
+
+Functions include:
+* Accept request to start processing an Audio data source.
+* Accept stream from Microphone or File. 
+* Create a new **AudioStream** object to encapsulate processing functions for a given **StreamId**.
+* Set up an **AudioFeatureProcessor** and add to **AudioDispatcher**. 
+* Start the **AudioStream** process.
+
+**AudioFeatureProcessor** handles streamed Audio data from the input and derives a diverse set of useful Audio **features** from a collection of **AudioEventSource** objects.
+
+Features are sliced up and grouped over a given time **frame** increments in a sequence of **AudioEventFeatures**, by **sequence** number.
+For each such **frame** a signal is sent to the **Source** cell at the head of the processing network managed by the **Cortex** sub system.
+
+This triggers the flow of data through the internal data processing network
+
+### Cognition
+
+#### Cortex
+
+### Actuation
+
+#### Voice
+
+### Workspace
+   
+#### Atlas
+
+### Store
+
+
 
 ## Component Functions
 
