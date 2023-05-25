@@ -185,20 +185,31 @@ Component manages input processing of Audio data.
 Functions include:
 * Accept request to start processing an Audio data source.
 * Accept stream from Microphone or File. 
-* Create a new **AudioStream** object to encapsulate processing functions for a given **StreamId**.
+* Create a new **AudioStream** object to encapsulate processing functions for a given **streamId**.
 * Set up an **AudioFeatureProcessor** and add to **AudioDispatcher**. 
 * Start the **AudioStream** process.
 
 **AudioFeatureProcessor** handles streamed Audio data from the input and derives a diverse set of useful Audio **features** from a collection of **AudioEventSource** objects.
 
-Features are sliced up and grouped over a given time **frame** increments in a sequence of **AudioEventFeatures**, by **sequence** number.
-For each such **frame** a signal is sent to the **Source** cell at the head of the processing network managed by the **Cortex** sub system.
+Features are sliced up and grouped over a given incremental time **frame** in a sequence of **AudioEventFeatures**, by **sequence** number.
+For each such **frame** a signal is sent to the **Source** cell at the head of the processing network managed by the **Cortex** sub system with the **Cognition** module.
 
-This triggers the flow of data through the internal data processing network
 
 ### Cognition
+Contains components for handling internal data processing and the transformation of input to output.
 
 #### Cortex
+Manages a network of **Cell** components.  for handling external system signal input and pre-processing.
+
+Functions include:
+* Initially uses **Weaver** component to build the processing network by connecting together a collection of **Cell**s, each associated with a specific type of **Processor**. **Cell**s instances created using **Generator** component.
+* **Cell**s can be connect together from input to output in a many-to-many relationship.
+* The network is composed of layers within which are groups of **Cell**s so allowing for a series of parallel and sequential processing events on data frames in the current, ongoing stream sequence from input **Source** to output **Sink**.
+* Each processor **Cell** accepts input on an asynchronous queue and processes data frame on its own dedicated **Thread**.
+* **AudioEventFeatures** for each **sequence** feed into the processes that gradually and in cooperation with each other, build a data mdoel intyhe **Workspace**
+* Within the **Workspace**, many varieties of **ToneMap**s and other data items are generated containing useful data by **deriving**, **integrating** and **synthesising** Musical information relating to 12 tone Pitch, Note, Tone, Rhythm, Chords, Beats and so on.
+
+For each such **frame** a signal is sent to the **Source** cell at the head of the processing network managed by the **Cortex** sub system with the **Cognition** module.
 
 ### Actuation
 
