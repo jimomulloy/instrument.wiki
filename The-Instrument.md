@@ -39,9 +39,11 @@ All aspects of the system are fully configured with reusable and externalised ke
 ![instrumentblocks drawio](https://user-images.githubusercontent.com/2285093/234254733-55b78d61-4775-4da7-9243-c2b86f83650b.png)
 
 ### Instrument
-Main application container, and root boot and application lifecycle control.
+package: **jomu.instrument**
 
-**Organ** API - common base API for system modules
+Main application container, and root launch and lifecycle control.
+
+**Organ** API - Common base API for the organisation of system modules, composed as a hierarchy of interacting parts sharing a coordinated lifecycle.
 
 **Instrument** component - Main root container and lifecycle manager.
 
@@ -52,10 +54,8 @@ Manages lifecycle of:
 * **Console**
 * **Coordinator**
 
-package: jomu.instrument
-
 ### Monitor
-package: jomu.instrument.monitor
+package: **jomu.instrument.monitor**
 
 User interface for monitoring and application control functions.
 
@@ -64,7 +64,7 @@ User interface for monitoring and application control functions.
 * **Visor** API defines user interface.
 
 ### Control
-package: jomu.instrument.control
+package: **jomu.instrument.control**
 
 System Configuration control and process coordination functions.
 
@@ -79,14 +79,14 @@ System Configuration control and process coordination functions.
 * **Voice**
 
 ### Perception
-package: jomu.instrument.perception
+package: **jomu.instrument.perception**
 
 Input and pre-processing of external signal sources, including;
 
 **Hearing** component processes Audio signals as sampled sound wave form data from file or microphone source.
 
 ### Cognition
-package: jomu.instrument.cognition
+package: **jomu.instrument.cognition**
 
 Internal data processing.
 
@@ -99,14 +99,14 @@ Each **Cell** of contains a specialised instance of a Processor that acts on the
 Processors update internal model state through the **Workspace** API.
 
 ### Actuation
-package: jomu.instrument.actuation
+package: **jomu.instrument.actuation**
 
 Pre processing and output from the results of the internal data processing.
 
 **Voice** component processes internal data model and produces Audio and Midi output through sound players and as file. 
 
 ### Workspace
-package: jomu.instrument.workspace
+package: **jomu.instrument.workspace**
 
 Data model for processed data.
 
@@ -115,7 +115,7 @@ Data model for processed data.
 * InstrumentSessionManager component contains status information for the current user session and processing runs.
 
 ### Store
-package: jomu.instrument.storage
+package: **jomu.instrument.storage**
 
 Data store for managing persistence of processed data.
 
