@@ -148,8 +148,18 @@ High level view of Process flow through System modules
 ![InstrumentSystemFlow drawio](https://user-images.githubusercontent.com/2285093/234255093-b384691c-bc0a-4bec-b3e5-9a1fe348c890.png)
 
 
-* Monitor 
-    * Visor
+### Monitor 
+Contains components for managing User Interaction.
+
+####Visor
+API for components to implement various forms of UI.
+For example implementation using Java SWING for Desktop application.
+Functions include:
+* Display various graphical Views of internal data from Workspace objects.
+* Provide controls to operate the system, e.g. load audio files,
+* Set values for system Configuration parameters.
+Control to trigger audio process thro the Coordinator API
+
 * Control
     * Coordinator
 * Perception
