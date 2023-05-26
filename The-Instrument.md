@@ -2,8 +2,7 @@
 1. [Introduction](#Introduction)
 2. [Technology](#Technology)
 3. [Design](#Design)
-4. [Process Flow](#Process Flow)
-5. [Components](#Components)
+4. [Components](#Components)
 
 # Introduction
 
@@ -28,13 +27,13 @@ I have also used the Quarkus framework for CDI, not really necessary, but just t
 
 Desktop application installers with self contained JDK created using JPackage.
 
-Swing was used for the Desktop client. Though deemed old fasioned is I can code eaily in it and ned to trun soem out quick and dirty.
-Irsaliuse alter UI wou be the mdoe ay btu thsi sduifd for now.
+Swing was used for the Desktop client. Though it may be deemed old fashioned, I can code easily in it and I needed to turn something out quick and dirty.
+I realise alternative UI, e.g. JavaFX or some non-Java thing would be the modern way but this will suffice for now.
 
 
 ## IDE
 
-I have recently over several years used VSCode and Intellij. However my first love is Eclispe adn given gthe optio wodul pref to contiu wor with that tool. It keep upto date and owit soe cogfn mor thsa dsuufes and ai til pr that soldi UI.
+I have recently at work over several years used VSCode and IntelliJ. However my first love is **Eclipse** and given the option would prefer to contine working with that tool as I have done on this project. It keeps upto date and with some configuration more than suffices and I still prefer that solid UI.
 
 
 # Design
