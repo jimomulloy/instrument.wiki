@@ -327,30 +327,44 @@ A cortex cell **Processor** that accepts the initial trigger signal from the **H
 
 * ConstantQ
 
-A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **ConstantQFeatures** as extracted from the Audio stream. The Constant Q transform function is provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. Constant Q provides a good basis for deriving musically relevant 12 tone pitched data from the sampled audio data source with the time frame scale as defaulting to 100ms. ([ConstantQ ](http://academics.wellesley.edu/Physics/brown/pubs/cq1stPaper.pdf)
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **ConstantQFeatures** as extracted from the Audio stream. The Constant Q transform function is provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. Constant Q provides a good basis for deriving musically relevant 12 tone pitched data from the sampled audio data source with the time frame scale as defaulting to 100ms. [ConstantQ](http://academics.wellesley.edu/Physics/brown/pubs/cq1stPaper.pdf)
 
 The **Processor** further applies many, optional filters as defined by the system configuration, including:
 
 Envelope Whitening, Harmonic Overtone filtering, Pitch Semitone Sharpening,  Amplitude (Compression, Squaring, Low Thresholding, Scaling, Adaptive Whitening and Decibel Scaling.)
 
 
+* FFT PitchDetect
+
+* YIN
+
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **YINFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **YIN** pitch detection algorithm with a **PitchProcessor** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. The YIN algorithm aims to derive a single dominant pitch which may be of use in some cases - [YIN](http://miracle.otago.ac.nz/postgrads/tartini/papers/A_Smarter_Way_to_Find_Pitch.pdf)
+
+The **Processor** (and others below,) further applies a pitch detection algorithm, as yet far from complete, if partially based on great work of A. Klappuri ([A. P. Klapuri, “Multiple fundamental frequency estimation based on harmonicity and spectral smoothness,”](https://www.ee.columbia.edu/~dpwe/papers/Klap03-multif0.pdf)
+
+* SpectralPeaks
+
+
+* SACF
+
+
+* Cepstrum
+
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **CepstrumFeatures** as extracted from the Audio stream. These features are derived from a data source that uses a custom **Autocorrelation** algorithm. [CEPSTRUM] (https://en.wikipedia.org/wiki/Cepstrum), [Autocorrelation](http://www.apsipa.org/proceedings_2010/pdf/APSIPA103.pdf) (https://en.wikipedia.org/wiki/Cepstrum)
+
+* MFCC
+
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **MFCCFeatures** (Mel-frequency cepstral coefficients,) as extracted from the Audio stream. These features are derived from a data source that uses a custom **Autocorrelation** algorithm. [MFCC](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum)
+
+
 * Beat Detect
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **BeatFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **ComplexOnsetDetector** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
 
-* YIN
-A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **BeatFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **ComplexOnsetDetector** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
-* Cepstrum
-
 * Percussion
 
-* FFT PitchDetect
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **PercussionFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **ComplexOnsetDetector** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
 
-* MFCC
-
-* SpectralPeaks
-
-* SACF
 
 * Chroma
 
