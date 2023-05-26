@@ -1,8 +1,8 @@
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [Technology](#Technology)
-3. [Design](#Design)
-4. [Components](#Components)
+2. [Design](#Design)
+3. [Components](#Components)
+4. [Technology](#Technology)
 
 # Introduction
 
@@ -14,26 +14,6 @@ The purpose of my doing this "side" project was to:
 ([Spotify](https://open.spotify.com/artist/0q6YXdTHAKSurxHEoAxbDm?si=alkeorFsRVSHRuE1dqLCqw) and [YouTube](https://www.youtube.com/channel/UCC1zuBMO0TDeicMlU1xzCZA))
 
 The work is based on ideas and techniques that I have taken from the _many_ wonderful insights in the rich field of "MIR", (Music Information Retrieval,) research and practice. I have also derived and built on many examples of Java signal processing code from here on Github and beyond. Please see credits section below, but most of all I must credit "Meinard Muller" for his great and unique text book, "Fundamentals of Music processing" ([Amazon Books](https://www.amazon.co.uk/Fundamentals-Music-Processing-Algorithms-Applications/dp/3319357654/ref=sxts_rp_s_1_0?content-id=amzn1.sym.07198d44-a16f-4503-b71e-3f4c67470a0f%3Aamzn1.sym.07198d44-a16f-4503-b71e-3f4c67470a0f&crid=NBI9Y2UQQ7QS&cv_ct_cx=fundamentals+of+music+processing&keywords=fundamentals+of+music+processing&pd_rd_i=3319357654&pd_rd_r=24499a8c-5353-43e8-888c-b3085bd81b92&pd_rd_w=G3ide&pd_rd_wg=25G1C&pf_rd_p=07198d44-a16f-4503-b71e-3f4c67470a0f&pf_rd_r=1B9S6KSZG2MRASWSXJ6R&qid=1684838823&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=fundamentals+of+music+processing%2Caps%2C83&sr=1-1-1890b328-3a40-4864-baa0-a8eddba1bf6a)) and also the developers of the Java project, "Tarsos" which I have used as the core library for Java audio signal processing. ([Tarsos on Github](https://github.com/JorenSix/Tarsos))
-
-# Technology
-
-## Java 
-
-Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the implementation. 
-
-However, briefly, my aim here was to use pure, core Java 17 built as a Maven project.
-
-I have also used the Quarkus framework for CDI, not really necessary, but just to get some experience with it and does work well with the AWS CLoud service version of the implementation too.
-
-Desktop application installers with self contained JDK created using JPackage.
-
-Swing was used for the Desktop client. Though it may be deemed old fashioned, I can code easily in it and I needed to turn something out quick and dirty.
-I realise alternative UI, e.g. JavaFX or some non-Java thing would be the modern way but this will suffice for now.
-
-
-## IDE
-
-I have recently at work over several years used VSCode and IntelliJ. However my first love is **Eclipse** and given the option would prefer to contine working with that tool as I have done on this project. It keeps upto date and with some configuration more than suffices and I still prefer that solid UI.
 
 
 # Design
@@ -554,4 +534,26 @@ There are three levels of configuration:
 3. Various alternative - "instument-*****.properties". Override "styles" that can be dynamically loaded and generated from the UI, e.g. "instrument-folk.properties" - contains sub set of value tuned to a specific audio data source type or task.   
 
 Properties are validated by the **ParameterValidator** component and this validation is controlled by configuration in the file "parameter-validation.properties".
+
+
+# Technology
+
+## Java 
+
+Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the implementation. 
+
+However, briefly, my aim here was to use pure, core Java 17 built as a Maven project.
+
+I have also used the Quarkus framework for CDI, not really necessary, but just to get some experience with it and does work well with the AWS CLoud service version of the implementation too.
+
+Desktop application installers with self contained JDK created using JPackage.
+
+Swing was used for the Desktop client. Though it may be deemed old fashioned, I can code easily in it and I needed to turn something out quick and dirty.
+I realise alternative UI, e.g. JavaFX or some non-Java thing would be the modern way but this will suffice for now.
+
+
+## IDE
+
+I have recently at work over several years used VSCode and IntelliJ. However my first love is **Eclipse** and given the option would prefer to contine working with that tool as I have done on this project. It keeps upto date and with some configuration more than suffices and I still prefer that solid UI.
+
 
