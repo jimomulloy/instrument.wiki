@@ -43,7 +43,7 @@ package: **jomu.instrument**
 
 Main application container, and root launch and lifecycle control.
 
-**Organ** API - Common base API for the organisation of system modules, composed as a hierarchy of interacting Component parts sharing a coordinated lifecycle.
+**Organ** API - Common base API for the organisation of system modules, composed as a hierarchy of interacting Component parts sharing a coordinated lifecycle. The **instrument** is built as a **Body** of **Organs**s.
 
 **Instrument** component - Main root container and lifecycle manager.
 
@@ -293,11 +293,26 @@ The Cortex manages a network of **Cell** components each with an associated **Pr
 Binds together the Cortex Cell processing network. 
 Cells chained together via **Dendrite** input and **Axon** output connectors to form layered groups of linked Cell processing units.
 
-* **Generator**
+* **Generator**.
 
-Used by **Weaver** to build specific instances of **Processor**s to bind to given **Cell*s as defined by the **CellType**.  
+Used by **Weaver** to build specific instances of **Processor**s to bind to given **Cell**s as defined by the **CellType**.  
 
-* Cell Processors
+* **Cell**
+
+A Cell is the basic abstract holder for processing unit functions within the Cortex network. It is defined by a **CellType** and provides a lifecycle API.
+
+* **NuCell**
+
+A NuCell extends the basic **Cell** class and functions as a general node within the Cortex network by managing links between upstream and downstream nodes. The API is modelled as a simple "Neuron" like structure with a set of **Dendrite**s for input and an **Axon** for output connections. Each cell has its own **BlockingQueue** to receive incoming signals. When a sufficient signal threshold rule is received then the associated **Processor** function  is invoked. The **Processor** takes a message off the queue containing **StreamId** and frame **Sequence Number** which are used to act on the parts of the **Workspace** data model. As a result of processing some new frames of data are generated for subsequent processing further downstream. The idea of the **NUCell** component comes from both the **[Perceptron](https://en.wikipedia.org/wiki/Perceptron)**neurons and the concept of a **UGen** that is common in audio signal processign applcitions, (E.g. As dexribed in this project [Beads](http://www.beadsproject.net/))
+
+
+* **Cell Processors**
+
+The Cell Processors extend the **ProcessorCommon** base class and provide a specific processing function, some of whcih are described by the components below. 
+
+This diagram illustrates the **NuCell** scheme:
+
+![InstrumentNuCell drawio](https://github.com/jimomulloy/instrument/assets/2285093/7c908f8c-8512-4418-b9d7-f4e328601433)
 
 
 ### Input Layer
@@ -305,7 +320,7 @@ Used by **Weaver** to build specific instances of **Processor**s to bind to give
 * Source Input
 
 
-### Differention Layer
+### Differentiation Layer
 
 * ConstantQ
 
