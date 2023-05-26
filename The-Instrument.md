@@ -1,6 +1,9 @@
 # Table of Contents
 1. [Introduction](#Introduction)
-2. [Design](#Design)
+2. [Technology](#Technology)
+3. [Design](#Design)
+4. [Process Flow](#Process Flow)
+5. [Components](#Components)
 
 # Introduction
 
