@@ -23,7 +23,7 @@ Please refer to the project [Instrument Project README](https://github.com/jimom
 
 However, briefly, my aim here was to use pure, core Java 17 built as a Maven project.
 
-I have also used the Quarkus framework for CDI, not really necessary, but just to get some experience with it and work well with the AWS version of the implementation too.
+I have also used the Quarkus framework for CDI, not really necessary, but just to get some experience with it and does work well with the AWS CLoud service version of the implementation too.
 
 Desktop application installers with self contained JDK created using JPackage.
 
