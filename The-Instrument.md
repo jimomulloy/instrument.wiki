@@ -254,157 +254,153 @@ API for components to implement various forms of persistent model data storage.
 For example, the implementation using local file system and MicroStream IO Desktop application.
 
 
-## Component Functions
+# Component Functions
 
 Summary description of the function of the main components in each sub system module.
 
 ![InstrumentComponents drawio](https://user-images.githubusercontent.com/2285093/234255193-8721a643-b0fe-4e77-a650-b9459880ab8b.png)
 
 
-* Hearing
+## Hearing
 
-File Audio Input 
+* File Audio Input 
 
-Microphone Audio Input 
+* Microphone Audio Input 
 
-Audio Calibration
+* Audio Calibration
 
-Audio Format Convert
+* Audio Format Convert
 
-Audio Input Stream
+* Audio Input Stream
 
-Audio Process Dispatcher
+* Audio Process Dispatcher
 
-Audio Feature  Processor
+* Audio Feature  Processor
 
-Audio Feature Frames
+* Audio Feature Frames
 
-Audio Event Source Processors
-
-
-* Cortex
+* Audio Event Source Processors
 
 
-Control Layer
+## Cortex
 
-Weaver
+### Control Layer
 
-Generator
+* Weaver
 
-Processor Cells
+* Generator
 
-
-Input Layer
-
-Source Input
+* Cell Processors
 
 
-Differention Layer
+### Input Layer
 
-ConstantQ
-
-Source Input
-
-Beat Detect
-
-YIN
-
-Cepstrum
-
-Percussion
-
-FFT PitchDetect
-
-MFCC
-
-SpectralPeaks
-
-SACF
-
-Chroma
-
-Peak Detect
-
-HPS
-
-Onset Detect
+* Source Input
 
 
-Integration Layer
+### Differention Layer
 
-Integrate
+* ConstantQ
+
+* Source Input
+
+* Beat Detect
+
+* YIN
+
+* Cepstrum
+
+* Percussion
+
+* FFT PitchDetect
+
+* MFCC
+
+* SpectralPeaks
+
+* SACF
+
+* Chroma
+
+* Peak Detect
+
+* HPS
+
+* Onset Detect
 
 
-Derivatrion Layer
+### Integration Layer
 
-Notate
-
-
-Synthesis Layer
-
-Synthesis
+* Integrate
 
 
-Output Layer
+### Derivation Layer
 
-Sink Output
+* Notate
 
 
-* Workspace
+### Synthesis Layer
+
+* Synthesis
+
+
+### Output Layer
+
+* Sink Output
+
+
+## * Workspace
 
 ![InstrumentWorkspaceModel drawio (1)](https://github.com/jimomulloy/instrument/assets/2285093/15030f05-7dcd-4bf6-863d-10fa979c3296)
 
 
-Atlas
+* Atlas
 
-Instrument Session Manager
+* Instrument Session Manager
 
-ToneMap
+* ToneMap
 
-ToneTimeFrame
+* ToneTimeFrame
 
-PitchSet
+* PitchSet
 
-TimeSet
+* TimeSet
 
-NoteListElement
+* NoteListElement
 
-ChordListElement
+* ChordListElement
 
-ChordNote
+* ChordNote
 
-NoteTimbre
+* NoteTimbre
 
-ToneSynthesiser
+* ToneSynthesiser
 
-NoteTracker
-
-
-
-* Actuation
-
-Voice
-
-MIDI Synthesis
-
-Audio Synthesis
-
-Audio ReSynthesis
-
-MIDI File Write
-
-Audio File Write
-
-MIDI Multi Track Player
-
-Audio Player
+* NoteTracker
 
 
-* Store
+### Voice
 
-Configuration Files
+* MIDI Synthesis
 
-Media Files
+* Audio Synthesis
 
-ObjectDB
+* Audio ReSynthesis
+
+* MIDI File Write
+
+* Audio File Write
+
+* MIDI Multi Track Player
+
+* Audio Player
+
+
+### Store
+
+* Configuration Parameter Files
+
+* Media Files
+
+* ObjectDB
 
