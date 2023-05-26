@@ -288,11 +288,13 @@ The Cortex manages a network of **Cell** components each with an associated **Pr
 
 ### Control Layer
 
-* Weaver
+* **Weaver**.
+
 Binds together the Cortex Cell processing network. 
 Cells chained together via **Dendrite** input and **Axon** output connectors to form layered groups of linked Cell processing units.
 
-* Generator
+* **Generator**
+
 Used by **Weaver** to build specific instances of **Processor**s to bind to given **Cell*s as defined by the **CellType**.  
 
 * Cell Processors
