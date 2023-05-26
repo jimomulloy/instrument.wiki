@@ -210,8 +210,8 @@ Functions include:
 * **Cell**s can be connect together from input to output in a many-to-many relationship.
 * The network is composed of layers within which are groups of **Cell**s so allowing for a series of parallel and sequential processing events on data frames in the current, ongoing stream sequence from input **Source** to output **Sink**.
 * Each processor **Cell** accepts input on an asynchronous queue and processes data frame on its own dedicated **Thread**.
-* **AudioEventFeatures** for each **sequence** feed into the processes that gradually and in cooperation with each other, build a data mdoel intyhe **Workspace**
-* Within the **Workspace**, many varieties of **ToneMap**s and other data items are generated to contain data calculet byt th proewsews.
+* **AudioEventFeatures** for each **sequence** feed into the processes that gradually and in cooperation with each other, build a data model in the **Workspace**
+* Within the **Workspace**, many varieties of **ToneMap**s and other data items are generated to contain data as calculated by the processors.
 * Useful musical information is created by **deriving**, **integrating** and **synthesising** Musical information relating to 12 tone Pitch, Note, Tone, Rhythm, Chords, Beats and so on.
 * A final **Sink** process sends a signal for each incoming frame stream **sequence** to the **Voice** component for subsequent output processing.
 
@@ -303,12 +303,12 @@ A Cell is the basic abstract holder for processing unit functions within the Cor
 
 * **NuCell**
 
-A NuCell extends the basic **Cell** class and functions as a general node within the Cortex network by managing links between upstream and downstream nodes. The API is modelled as a simple "Neuron" like structure with a set of **Dendrite**s for input and an **Axon** for output connections. Each cell has its own **BlockingQueue** to receive incoming signals. When a sufficient signal threshold rule is received then the associated **Processor** function  is invoked. The **Processor** takes a message off the queue containing **StreamId** and frame **Sequence Number** which are used to act on the parts of the **Workspace** data model. As a result of processing some new frames of data are generated for subsequent processing further downstream. The idea of the **NUCell** component comes from both the **[Perceptron](https://en.wikipedia.org/wiki/Perceptron)**neurons and the concept of a **UGen** that is common in audio signal processign applcitions, (E.g. As dexribed in this project [Beads](http://www.beadsproject.net/))
+A NuCell extends the basic **Cell** class and functions as a general node within the Cortex network by managing links between upstream and downstream nodes. The API is modelled as a simple "Neuron" like structure with a set of **Dendrite**s for input and an **Axon** for output connections. Each cell has its own **BlockingQueue** to receive incoming signals. When a sufficient signal threshold rule is received then the associated **Processor** function  is invoked. The **Processor** takes a message off the queue containing **StreamId** and frame **Sequence Number** which are used to act on the parts of the **Workspace** data model. As a result of processing some new frames of data are generated for subsequent processing further downstream. The idea of the **NUCell** component comes from both the concepts of a **[Perceptron](https://en.wikipedia.org/wiki/Perceptron)** and that of a **UGen**, the latter being common in audio signal processing applications, (e.g. as described in this project [Beads](http://www.beadsproject.net/).)
 
 
 * **Cell Processors**
 
-The Cell Processors extend the **ProcessorCommon** base class and provide a specific processing function, some of whcih are described by the components below. 
+A set of various Cell Processors extend the **ProcessorCommon** base class and provide specific processing function, some of which are described by the components below. 
 
 This diagram illustrates the **NuCell** scheme:
 
@@ -319,10 +319,15 @@ This diagram illustrates the **NuCell** scheme:
 
 * Source Input
 
+A cortex cell **Processor** that accepts the initial trigger signal from the **Hearing** **AudioFeatureProcessor**. This signal contains the **StreamId** and **Sequence Number** that indicates that a new set of **AudioEventFeatures** are ready for processing by the Cortex network. The processor acts as bridge and passes the signal on to the next **Differentiation** layer in the network.
+
 
 ### Differentiation Layer
 
 * ConstantQ
+
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **ConstantQFeatures**. The Constant Q transform is pro by a COsntQ absed data soruce pro nby the **TArsos** DSP lubrayr. COsnt Q data pro the absi dat and is well suited to data may a Se **http://academics.wellesley.edu/Physics/brown/pubs/cq1stPaper.pdf**
+
 
 * Source Input
 
