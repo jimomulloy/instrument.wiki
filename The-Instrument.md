@@ -264,24 +264,17 @@ Summary description of the function of the main components in each sub system mo
 
 ## Hearing
 
+Supports the following functions:
+
 * File Audio Input 
-
 * Microphone Audio Input 
-
 * Audio Calibration
-
 * Audio Format Convert
-
 * Audio Input Stream
-
 * Audio Process Dispatcher
-
-* Audio Feature  Processor
-
+* Audio Feature Processor
 * Audio Feature Frames
-
 * Audio Event Source Processors
-
 
 ## Cortex
 
@@ -320,7 +313,7 @@ This diagram illustrates the **NuCell** scheme:
 
 Bridge from **Hearing** into the **Cortex** processing network
 
-* Source Input
+* **Source Input**
 
 A cortex cell **Processor** that accepts the initial trigger signal from the **Hearing** **AudioFeatureProcessor**. This signal contains the **StreamId** and **Sequence Number** that indicates that a new set of **AudioEventFeatures** are ready for processing by the Cortex network. The processor acts as bridge and passes the signal on to the next **Differentiation** layer in the network.
 
@@ -329,7 +322,7 @@ A cortex cell **Processor** that accepts the initial trigger signal from the **H
 
 Initial extract and transformations of audio feature into internal **ToneMap** data models. This layer will only process data from the single current sequence time frame.
 
-* ConstantQ
+* **ConstantQ**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **ConstantQFeatures** as extracted from the Audio stream. The Constant Q transform function is provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. Constant Q provides a good basis for deriving musically relevant 12 tone pitched data from the sampled audio data source with the time frame scale as defaulting to 100ms. [ConstantQ](http://academics.wellesley.edu/Physics/brown/pubs/cq1stPaper.pdf)
 
@@ -338,7 +331,7 @@ The **Processor** further applies many, optional filters as defined by the syste
 Calibration, Normalisation, Envelope Whitening, Harmonic Overtone filtering, Pitch Semitone Sharpening,  Amplitude (Compression, Squaring, Low Thresholding, Scaling, Adaptive Whitening and Decibel Scaling.)
 
 
-* FFT PitchDetect
+* **FFT PitchDetect**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **PitchDetectorFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **SDFT** pitch detection algorithm with a **PitchProcessor** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
 [Discrete-time STFT](https://en.wikipedia.org/wiki/Short-time_Fourier_transform)
@@ -346,39 +339,39 @@ A cortex cell **Processor** that creates a specific **ToneMap** frame using data
 The **Processor** (and others below,) further applies a pitch detection algorithm, as yet far from complete, if partially based on great work of A. Klappuri.
 [A. P. Klapuri, “Multiple fundamental frequency estimation based on harmonicity and spectral smoothness,”] https://www.ee.columbia.edu/~dpwe/papers/Klap03-multif0.pdf)
 
-* SpectralPeaks
+* **SpectralPeaks**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **SpectralPeaksFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **SDFT** pitch detection algorithm with a **SpectralPeaksProcessor** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
 
 
-* YIN
+* **YIN**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **YINFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **YIN** pitch detection algorithm with a **PitchProcessor** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. The YIN algorithm aims to derive a single dominant pitch which may be of use in some cases.
 [YIN](http://miracle.otago.ac.nz/postgrads/tartini/papers/A_Smarter_Way_to_Find_Pitch.pdf)
 
 
-* Cepstrum
+* **Cepstrum**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **CepstrumFeatures** as extracted from the Audio stream. These features are derived from a data source that uses a custom **Autocorrelation** algorithm. 
 [CEPSTRUM](https://en.wikipedia.org/wiki/Cepstrum)
 [Autocorrelation](http://www.apsipa.org/proceedings_2010/pdf/APSIPA103.pdf) (https://en.wikipedia.org/wiki/Cepstrum)
 
-* MFCC
+* **MFCC**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **MFCCFeatures** (Mel-frequency cepstral coefficients,) as extracted from the Audio stream. These features are derived from a data source that uses a custom **Autocorrelation** algorithm. 
 [MFCC](https://en.wikipedia.org/wiki/Mel-frequency_cepstrum)
 
-* SACF
+* **SACF**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **SACFFeatures**, (,) as extracted from the Audio stream. These features are derived from a data source that uses a custom **Autocorrelation** algorithm. 
 [SACF](https://en.wikipedia.org/wiki/Cepstrum)
 
 
-* Beat Detect
+* **Beat Detect**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **BeatFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **ComplexOnsetDetector** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
 
-* Percussion
+* **Percussion**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **PercussionFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **PercussionOnsetDetector** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
 
@@ -389,13 +382,13 @@ A cortex cell **Processor** that creates a specific **ToneMap** frame using data
 Further processing of output from the **Differentiation Layer** to derive further useful features in the **Workspace** models. This layer may process data from across a series of time sequence frames, current and "historical".
 
 
-* Onset Detect
+* **Onset Detect**
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame derived from data generated by the **ConstantQ** processor as above. 
 Onsets as delta amplitude are detected by comparing previous time data frames with current data frame for a given stream sequence.
 
 
-* Chroma
+* **Chroma**
 
 A cortex cell **AudioChromaPreProcessor** and **AudioChromaPostProcessor** that create a set of specific **ToneMap** frames of "Chromatic Chord" based musically useful information as derived from data generated by the **ConstantQ** and other pitch extraction  processors as above. 
 
@@ -403,7 +396,7 @@ A cortex cell **AudioChromaPreProcessor** and **AudioChromaPostProcessor** that 
 [Meinard Muller and CENS](https://www.audiolabs-erlangen.de/resources/MIR/FMP/C7/C7S2_CENS.html)
 
 
-* HPS
+* **HPS**
 
 A cortex cell **AudioHpsProcessor** that creates a set of specific **ToneMap** frames of "Harmonic/Percussive Separated" musically useful information as derived from data generated by the **ConstantQ** and other pitch extraction  processors as above. 
 
@@ -416,13 +409,13 @@ Pitch amplitudes for a given **ToneMap** time frame are calculated by using the 
 
 Processing of output from the **Derivation and Differentiation Layer** to combine and aggregate further useful features in the **Workspace** models. This layer may process data from across a series of time sequence frames, current and "historical".
 
-* Integrate
+* **Integrate**
 
 A cortex cell **AudioIntegrateProcessor** that creates a set of **ToneMap** frames of data merged from all of the above upstream processors.
 
 ### Further layer of Derivation and Aggregation
 
-* Notate
+* **Notate**
 
 A cortex cell **AudioNotateProcessor** that creates a set of **ToneMap** frames of data derive from merged from **Integrate** layer.
 
@@ -433,7 +426,7 @@ Uses **AudioTuner** functions to scan across time frames and generate a set of *
 
 Final layer of processing, from output of all the above layers to synthesise a full description of useful musical information in terms of hamronics, pitched notes, chors , rythm ad so on. This layer may process data from across a series of time sequence frames, current and "historical".
 
-* Synthesis
+* **Synthesis**
 
 A cortex cell **AudioSynthesisProcessor** that creates a set of **ToneMap** frames of data derived upstream layers.
 
@@ -444,81 +437,77 @@ Assembles data from **ToneMap**s for pitch note, chord and beat and uses **ToneS
 
 Bridge from **Cortex** processing network out to the **Voice** sub system process.
 
-* Sink Output
+* **Sink Output**
 
 A cortex cell **AudioSinkProcessor** that creates a calls the **Voice** musical data and sound output functions, passing reference to incoming frames from the **Synthesis** layer.
 
 Signals process network close down operations for a given **StreamId** when the last **Sequence number** frame for the current stream is detected.
 
-## * Workspace
+## Workspace
+
+Entity Diagram of **ToneMap** Data Model:
 
 ![InstrumentWorkspaceModel drawio (1)](https://github.com/jimomulloy/instrument/assets/2285093/15030f05-7dcd-4bf6-863d-10fa979c3296)
 
 
-* Atlas
+* **Atlas**
 
 A main directory for access to **ToneMap**s by key.
 
 
-* ToneMap
+* **ToneMap**
 
 Contains summary data and a set of **ToneTimeFrame**s for a specific type of information as generated by the **Cortex** process run for a given stream.
 
-* ToneTimeFrame
+* **ToneTimeFrame**
 
 Contains summary data and a set of **ToneMapElements**s for a specific type of information as generated by the **Cortex** process run for a given stream.
 
-* ToneMapElement
+* **ToneMapElement**
 
 Attributes describe tone power values for a specific pitch index in the context of an associated **ToneTimeFrame**.
 
-* PitchSet
+* **PitchSet**
 
 Defines the "Pitch" dimensions for a **ToneTimeFrame** in terms of the associated range of 12 tone based pitch and midi note index values.
 
-* TimeSet
+* **TimeSet**
 
 Defines the "Time" dimensions for a **ToneTimeFrame** in terms of the start time each frame is created.
 
 
-* NoteListElement
+* **NoteListElement**
 
 Attributes describe a candidate pitched "note" entity in the context of an associated **ToneTimeFrame** in terms of start time, duration, pitch index and amplitude.
 
-* ChordListElement
+* **ChordListElement**
 
 Attributes describe a candidate pitched "chroma chord" entity in the context of an associated **ToneTimeFrame** in terms of start time, duration, possible 12 note pitch indexes and amplitudes each defined by **ChordNote**s.
 
-* BeatListElement
+* **BeatListElement**
 
 Attributes describe a candidate rhythmic "beat" entity in the context of an associated **ToneTimeFrame** in terms of start time, duration and amplitude.
 
-* NoteTimbre
 
-* ToneSynthesiser
+* **ToneSynthesiser**
 
 A component provides a **synthesise** function that generates useful musical information from the **ToneMap** data model, including note track generation using **NoteTracker**, and quantisation and aggregation functions.
 
-* NoteTracker
+* **NoteTracker**
 
 A component provides a tracker functions that generates **NoteTrack**s to describe collections of pitched notes, chords and beats.
 
 
-* Instrument Session Manager
-
-A component provides a tracker functions that generates **NoteTrack**s t o dexcibe asoicve colletion of pitdh notes, chrid ana beats.
-
-
 ### Voice
 
-* MIDI Synthesis 
+* **MIDI Synthesis**
 
 The **MidiSynthesizer** component supports a Midi file writer and multi-track Midi player using the standard java sound API and whatever built in support is provided by the runtime operating system platform. 
 
 13 tracks of various types can be enabled and assigned to different MIDI GM instruments through the configuration and control scheme.
 These include 4 "voice" tracks (for pitched note tracks,) 2 "chord" tracks, 2 "pads", (each on Midi GM Channel 1-9,) and 4 "beats" tracks (on Midi GM Channel 10.)
 
-* Audio Synthesis
+* **Audio Synthesis**
 
 The **AudioSynthesizer** aims to support an Audio file writer and player. This is currently in-operative and under development. 
 
@@ -526,10 +515,20 @@ The **AudioSynthesizer** aims to support an Audio file writer and player. This i
 
 ### Store
 
-* Configuration Parameter Files
+* **Configuration Parameter Files**
 
+All aspects of the system can be controlled by a commonly accesible **ParameterManager** function. 
 
-* Media Files
+This is initialised from configuration property files containing key/value text entries.
 
-* ObjectDB
+Keys are defined in the file **InstrumentParameterNames**
+
+Properties files are included in project class path, e.g. in resource directories.
+
+There are three levels of configuration:
+1. "instrument.properties" file in the "instrument-core" module - default common configuration.
+2. "instrument-client.properties" file, a single instance should exist in the deployed client implementation module - e.g. in the instrument-desktop" module.
+3. Various alternative - "instument-*****.properties". Override "styles" that can be dynamically loaded and generated from the UI, e.g. "instrument-folk.properties" - contains sub set of value tuned to a specific audio data source type or task.   
+
+Properties are validated by the **ParameterValidator** component and this validation is controlled by configuration in the file "parameter-validation.properties".
 
