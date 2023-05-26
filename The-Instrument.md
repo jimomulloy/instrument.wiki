@@ -13,17 +13,26 @@ The purpose of my doing this "side" project was to:
 
 The work is based on ideas and techniques that I have taken from the _many_ wonderful insights in the rich field of "MIR", (Music Information Retrieval,) research and practice. I have also derived and built on many examples of Java signal processing code from here on Github and beyond. Please see credits section below, but most of all I must credit "Meinard Muller" for his great and unique text book, "Fundamentals of Music processing" ([Amazon Books](https://www.amazon.co.uk/Fundamentals-Music-Processing-Algorithms-Applications/dp/3319357654/ref=sxts_rp_s_1_0?content-id=amzn1.sym.07198d44-a16f-4503-b71e-3f4c67470a0f%3Aamzn1.sym.07198d44-a16f-4503-b71e-3f4c67470a0f&crid=NBI9Y2UQQ7QS&cv_ct_cx=fundamentals+of+music+processing&keywords=fundamentals+of+music+processing&pd_rd_i=3319357654&pd_rd_r=24499a8c-5353-43e8-888c-b3085bd81b92&pd_rd_w=G3ide&pd_rd_wg=25G1C&pf_rd_p=07198d44-a16f-4503-b71e-3f4c67470a0f&pf_rd_r=1B9S6KSZG2MRASWSXJ6R&qid=1684838823&sbo=RZvfv%2F%2FHxDF%2BO5021pAnSA%3D%3D&sprefix=fundamentals+of+music+processing%2Caps%2C83&sr=1-1-1890b328-3a40-4864-baa0-a8eddba1bf6a)) and also the developers of the Java project, "Tarsos" which I have used as the core library for Java audio signal processing. ([Tarsos on Github](https://github.com/JorenSix/Tarsos))
 
-# Tecnology
+# Technology
 
 ## Java 
-Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details.
-Heworv ,ebriefly , the aim her is to sue pure, core Java 17.
-Thigh the I ahev sziue QUerksu jsu as aifro 
-Teh isn-aws comd as budi oa AW cloudsevced usi nlamnbda fiun S3 se and cdk t obuild
-Thiog thsi is not a server sdi proejcy Iwn to at elat wo kwi soe mof ths 
+
+Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the implementation. 
+
+However, briefly, my aim here was to use pure, core Java 17 built as a Maven project.
+
+I have also used the Quarkus framework for CDI, not really necessary, but just to get some experience with it and work well with the AWS version of the implementation too.
+
+Desktop application installers with self contained JDK created using JPackage.
+
+Swing was used for the Desktop client. Though deemed old fasioned is I can code eaily in it and ned to trun soem out quick and dirty.
+Irsaliuse alter UI wou be the mdoe ay btu thsi sduifd for now.
+
 
 ## IDE
-I have recenetl at wrok oerv sde years sued Ijet and VSCoe. Heo my fdir love is Expslie and I stull mcuhptre yto use that, at rk of be of lfaison., Ifind it   used   sued Inlee and VScdoe  
+
+I have recently over several years used VSCode and Intellij. However my first love is Eclispe adn given gthe optio wodul pref to contiu wor with that tool. It keep upto date and owit soe cogfn mor thsa dsuufes and ai til pr that soldi UI.
+
 
 # Design
 
