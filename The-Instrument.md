@@ -195,8 +195,9 @@ Functions include:
 
 **AudioFeatureProcessor** handles streamed Audio data from the input and derives a diverse set of useful Audio **features** from a collection of **AudioEventSource** objects.
 
-Features are sliced up and grouped over a given incremental time **frame** in a sequence of **AudioEventFeatures**, by **sequence** number.
-For each such **frame** a signal is sent to the **Source** cell at the head of the processing network managed by the **Cortex** sub system with the **Cognition** module.
+Features are sliced up and grouped over a given incremental 100ms time **frame** in a sequence of **AudioEventFeatures**, by **sequence** number.
+For each such **frame** a signal is sent to the **Source** cell at the head of the processing network managed by the **Cortex** sub system with the **Cognition** module. The time frame increment is configurable but 100ms is a reasonable compromise to provide resolution and response requre by the across the system
+. 
 
 
 ### Cognition
@@ -326,15 +327,20 @@ A cortex cell **Processor** that accepts the initial trigger signal from the **H
 
 * ConstantQ
 
-A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **ConstantQFeatures**. The Constant Q transform is pro by a COsntQ absed data soruce pro nby the **TArsos** DSP lubrayr. COsnt Q data pro the absi dat and is well suited to data may a Se **http://academics.wellesley.edu/Physics/brown/pubs/cq1stPaper.pdf**
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **ConstantQFeatures** as extracted from the Audio stream. The Constant Q transform function is provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. Constant Q provides a good basis for deriving musically relevant 12 tone pitched data from the sampled audio data source with the time frame scale as defaulting to 100ms. ([ConstantQ ](http://academics.wellesley.edu/Physics/brown/pubs/cq1stPaper.pdf)
+The **Processor** furteher applies many, optional filters as defined by the system configuration, including:
+** Envelope Whitening
+** Harmonic Overtone filtering
+** Pitc Semitone Sharpening
+** Amplitude Compression, Squaring, Low Thresholding, Scaling, Adaptive Whitening and Decibel Scaling.		}
 
-
-* Source Input
 
 * Beat Detect
 
-* YIN
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **BeatFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **ComplexOnsetDetector** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
 
+* YIN
+A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **BeatFeatures** as extracted from the Audio stream. These features are derived from a data source that uses the **ComplexOnsetDetector** as provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. 
 * Cepstrum
 
 * Percussion
