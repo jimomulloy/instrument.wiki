@@ -271,15 +271,22 @@ Summary description of the function of the main components in each sub system mo
 
 Supports the following functions:
 
-* File Audio Input 
-* Microphone Audio Input 
-* Audio Calibration
-* Audio Format Convert
-* Audio Input Stream
-* Audio Process Dispatcher
-* Audio Feature Processor
-* Audio Feature Frames
-* Audio Event Source Processors
+###  Accept request to start processing an Audio data source.
+###  Accept stream from Microphone or File. 
+###  Calibrates overall power variation across audio file samples for use in later processing
+###  Audio Format Convert. Audio Feature processing assumes a common WAV file format. However the system can accept MP3 or OBJ files which will be 
+ automatically converted to WAV format and stored for processing in temp store.
+
+### Audio Event Feature Processors
+Creates a new **AudioStream** object to encapsulate processing functions for a given **StreamId**.
+Set up an **AudioFeatureProcessor** and add to **AudioDispatcher**. 
+Start the **AudioStream** process run.
+
+**AudioFeatureProcessor** manages processing of streamed Audio data from the input and derives a diverse set of useful Audio **features** from a collection of **AudioEventSource** objects.
+
+Features are sliced up and grouped over a given incremental 100ms time **frame** in a sequence of **AudioEventFeatures**, by **sequence** number.
+For each such **frame** a signal is sent to the **Source** cell at the head of the processing network managed by the **Cortex** sub system with the **Cognition** module. The time frame increment is configurable but 100ms is a reasonable compromise to provide resolution and response required by the across the system
+
 
 ## Cortex
 
