@@ -328,11 +328,10 @@ A cortex cell **Processor** that accepts the initial trigger signal from the **H
 * ConstantQ
 
 A cortex cell **Processor** that creates a specific **ToneMap** frame using data from the **ConstantQFeatures** as extracted from the Audio stream. The Constant Q transform function is provided by the **[Tarsos](https://github.com/JorenSix/Tarsos)** DSP library. Constant Q provides a good basis for deriving musically relevant 12 tone pitched data from the sampled audio data source with the time frame scale as defaulting to 100ms. ([ConstantQ ](http://academics.wellesley.edu/Physics/brown/pubs/cq1stPaper.pdf)
-The **Processor** furteher applies many, optional filters as defined by the system configuration, including:
-** Envelope Whitening
-** Harmonic Overtone filtering
-** Pitc Semitone Sharpening
-** Amplitude Compression, Squaring, Low Thresholding, Scaling, Adaptive Whitening and Decibel Scaling.		}
+
+The **Processor** further applies many, optional filters as defined by the system configuration, including:
+
+Envelope Whitening, Harmonic Overtone filtering, Pitch Semitone Sharpening,  Amplitude (Compression, Squaring, Low Thresholding, Scaling, Adaptive Whitening and Decibel Scaling.)
 
 
 * Beat Detect
