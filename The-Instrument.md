@@ -46,7 +46,7 @@ The following screenshots show an example of the "mobile" format **Instrument Am
 ![instamp3](https://github.com/jimomulloy/instrument/assets/2285093/a1f9cd7d-3e66-4faa-a8cd-0386e73bdce8)
 
 
-## Example 
+## Example WAV to MIDI transformations
 
 Input: **Bird Song WAV file**
 
