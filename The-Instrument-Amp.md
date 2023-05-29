@@ -26,7 +26,7 @@ Please refer to the project [Instrument Amp Project README](https://github.com/j
 
 ## Summary
 
-For more details on design of the Audio processing functiolality please see 
+For more details on design of the Audio processing functiolality please see [The Instrument Design](https://github.com/jimomulloy/instrument/wiki/The-Instrument#design)
 
 The follow diagram illustrates the architecture of AWS Cloud service based components.
 
