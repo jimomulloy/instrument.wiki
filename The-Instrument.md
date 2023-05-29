@@ -48,7 +48,11 @@ The following screenshots show an example of the "mobile" format **Instrument Am
 
 ## Example 
 
-Input: [[audio/XC128838 - Common Blackbird - Turdus merula merula.mp3]]
+Input: 
+
+
+https://github.com/jimomulloy/instrument/assets/2285093/8a473a45-1dbe-4854-a305-d638e797caf4
+
 
 Output: 
 
