@@ -48,16 +48,18 @@ The following screenshots show an example of the "mobile" format **Instrument Am
 
 ## Example 
 
-Input: 
+Input: **Bird Song WAV file**
 
-[Bird Song WAV file](https://github.com/jimomulloy/instrument/assets/2285093/8a473a45-1dbe-4854-a305-d638e797caf4)
+https://github.com/jimomulloy/instrument/assets/2285093/8a473a45-1dbe-4854-a305-d638e797caf4
 
 
-Output: 
+Output: **MIDI Voice Tracks**
 
-[MIDI Voice Tracks](https://github.com/jimomulloy/instrument/assets/2285093/7631fe3f-7032-48d7-aafa-5409009008a3)
+https://github.com/jimomulloy/instrument/assets/2285093/7631fe3f-7032-48d7-aafa-5409009008a3
 
-[MIDI Ensemble Tracks](https://github.com/jimomulloy/instrument/assets/2285093/f3b4b8e7-766d-459b-b20c-5d07fc904e8c)
+Output: **MIDI Ensemble Tracks**
+
+https://github.com/jimomulloy/instrument/assets/2285093/f3b4b8e7-766d-459b-b20c-5d07fc904e8c
 
 
 
