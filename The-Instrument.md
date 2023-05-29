@@ -563,8 +563,7 @@ I have also used the Quarkus framework for CDI, not really necessary, but just t
 
 Desktop application installers with self contained JDK created using JPackage.
 
-Swing was used for the Desktop client. Though it may be deemed old fashioned, I can code easily in it and I needed to turn something out quick and dirty.
-I realise alternative UI, e.g. JavaFX or some non-Java thing would be the modern way but this will suffice for now.
+Java Swing was used for the Desktop client. Though it may be deemed old fashioned, I can code easily in it and I needed to turn something out quick and dirty. I realise alternative UI, e.g. JavaFX or some non-Java thing would be the modern way but this will suffice for now.
 
 
 ## IDE
