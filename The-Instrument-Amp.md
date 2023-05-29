@@ -13,7 +13,7 @@ The server side functionality is implemented as an AWS Cloud based system within
 An additional github project, [instrumentamper](https://github.com/jimomulloy/instrumentamper) provides the client side web app. This is implemented as an AWS Amplify based React Javascript web browser application to deliver Authenticated access to the backend system. AWS Amplify services include a Cognito based User registration and access control sub system. 
 
 The AWS Amplify **Console** is used to configure a simple CI/CD process to trigger a build and deploy pipeline on Github project main branch commit.
-The AWS Amplify Console "Hosting" is also used to configure CDN and Route53 internet domain registration and web content delivery.
+The AWS Amplify Console "Hosting" is also used to configure CloudFront CDN and Route53 internet domain registration and web content delivery.
 
 The web app interacts with an AWS S3 object store which in turn generates event that trigger actions on a Lambda function that makes calls into the **instrument** core library functions. Input and output Media files are persisted on the S3 store.
 
