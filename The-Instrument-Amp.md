@@ -6,9 +6,19 @@
 
 # Introduction
 
-The "Instrument Amp" is an application system composed of modules.
+The "Instrument Amp" is an extension to [The Instrument Project](https://github.com/jimomulloy/instrument/wiki/The-Instrument) with the aim of delivering some of that functionality as a web application backed by services on the cloud.
 
-Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the implementation. However, briefly, my aim here was to use pure, core Java 17 built as a Maven project.
+The server side functionality is implemented as an AWS Cloud based system within the [instrument-aws](https://github.com/jimomulloy/instrument/tree/main/instrument-aws) maven sub module of the **instrument** project.
+
+The client side is built with the AWS Amplify services and provides a React Javascript based browser application that delivers Authenticated access to the backend system. ASW Amplify services include a Cognito based User registration and access control sub system. 
+
+AWS Amplify with its "Console" also provides the basis for a CDN int delivery and int with GIthub to proc a simep lCD/CI build and deploy on comit piepline wht the AW ampi console dpeloy on build
+
+The web app interacts with an AWS S3 object store which in turn genrt eventsd that trigger actions on a Lambda function that makes calls to the instrument core library functions. Input and output Media files are persisted on the S3 store.
+
+Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the server side implementation. 
+
+Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the web app implementation. 
 
 
 # Design
