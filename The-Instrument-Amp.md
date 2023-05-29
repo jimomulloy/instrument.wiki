@@ -39,6 +39,8 @@ The following diagram illustrates the Architecture of the AWS Cloud services bas
 
 The following screenshots show an example of the "mobile" format **Instrument Amp** web page. 
 
+![image](https://github.com/jimomulloy/instrument/assets/2285093/9bebd9d0-df71-4bad-a963-ec13cedd4e6d)
+
 ![instamp1](https://github.com/jimomulloy/instrument/assets/2285093/cbf57f81-4025-4d4a-9f8a-44318e9be82d)
 ![instamp2](https://github.com/jimomulloy/instrument/assets/2285093/9286289c-7b56-4a98-a7ec-f14d03e33fc9)
 ![instamp3](https://github.com/jimomulloy/instrument/assets/2285093/a1f9cd7d-3e66-4faa-a8cd-0386e73bdce8)
