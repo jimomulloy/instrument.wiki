@@ -13,7 +13,7 @@ The server side functionality is implemented as an AWS Cloud based system within
 An additional github project, [instrumentamper](https://github.com/jimomulloy/instrumentamper) provides the client side web app. This is implemented as an AWS Amplify based React Javascript web browser application to deliver Authenticated access to the backend system. AWS Amplify services include a Cognito based User registration and access control sub system. 
 
 The AWS Amplify **Console** is used to configure a simple CI/CD process to trigger a build and deploy pipeline on Github project main branch commit.
-The Console is also used to configure CDN and Route53 internet domain resistration and web content delivery.
+The AWS Amplify Console "Hosting" is also used to configure CDN and Route53 internet domain registration and web content delivery.
 
 The web app interacts with an AWS S3 object store which in turn generates event that trigger actions on a Lambda function that makes calls into the **instrument** core library functions. Input and output Media files are persisted on the S3 store.
 
@@ -26,12 +26,22 @@ Please refer to the project [Instrument Amp Project README](https://github.com/j
 
 ## Summary
 
-The overall design pattern of "perception, "thought" and "action" playfully models that of the elements of the "body/mind" as an organism. 
+For more details on design of the Audio processing functiolality please see 
+
+The follow diagram illustrates the architecture of AWS Cloud service based components.
+
+
+
 
 ## Screen shots
 
+![instamp1](https://github.com/jimomulloy/instrument/assets/2285093/cbf57f81-4025-4d4a-9f8a-44318e9be82d)
+![instamp2](https://github.com/jimomulloy/instrument/assets/2285093/9286289c-7b56-4a98-a7ec-f14d03e33fc9)
+![instamp3](https://github.com/jimomulloy/instrument/assets/2285093/a1f9cd7d-3e66-4faa-a8cd-0386e73bdce8)
 
-![20230524_144242605](https://github.com/jimomulloy/instrument/assets/2285093/a47b47f2-2e88-419c-8966-ff578b85d427)
+![image](https://github.com/jimomulloy/instrument/assets/2285093/c33703d8-736c-40f6-9910-ec4cd9d012d1)
+
+![image](https://github.com/jimomulloy/instrument/assets/2285093/65056521-e467-4815-8159-9a1e0201e8d9)
 
 
 # Components
