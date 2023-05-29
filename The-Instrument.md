@@ -48,9 +48,8 @@ The following screenshots show an example of the "mobile" format **Instrument Am
 
 ## Example 
 
-Input: [Bird Song WAV file](https://github.com/jimomulloy/instrument/blob/main/audio/XC128838 - Common Blackbird - Turdus merula merula.mp3)
+Input: [[audio/XC128838 - Common Blackbird - Turdus merula merula.mp3]]
 
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
 Output: 
 
 ## Modules
