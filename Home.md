@@ -1,5 +1,5 @@
 # Table of Contents
-1. [Introduction](#Introduction to Jim O'Mulloy's GITHUB projects)
+1. [Introduction](Introduction to Jim O'Mulloy's GITHUB projects)
 2. [The Instrument Project Documentaion](https://github.com/jimomulloy/instrument/wiki/The-Instrument)
 3. [The Instrument Amp Project Documentaion](https://github.com/jimomulloy/instrument/wiki/The-Instrument-Amp)
 4. [General Technical Notes](https://github.com/jimomulloy/instrument/wiki/Technical-Notes)
