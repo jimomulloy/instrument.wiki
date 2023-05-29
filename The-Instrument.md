@@ -33,9 +33,15 @@ All aspects of the system are fully configured with reusable and externalised ke
 
 ## Screen shots
 
+The following screenshots show examples of the "Desktop" format **Instrument** Java Swing based UI. 
+
 ![image](https://github.com/jimomulloy/instrument/assets/2285093/f3bcebb5-c716-4650-8e9e-b50bcd42f917)
 
-![20230524_144242605](https://github.com/jimomulloy/instrument/assets/2285093/a47b47f2-2e88-419c-8966-ff578b85d427)
+The following screenshots show an example of the "mobile" format **Instrument Amp** web page. 
+
+![instamp1](https://github.com/jimomulloy/instrument/assets/2285093/cbf57f81-4025-4d4a-9f8a-44318e9be82d)
+![instamp2](https://github.com/jimomulloy/instrument/assets/2285093/9286289c-7b56-4a98-a7ec-f14d03e33fc9)
+![instamp3](https://github.com/jimomulloy/instrument/assets/2285093/a1f9cd7d-3e66-4faa-a8cd-0386e73bdce8)
 
 ## Modules
 
