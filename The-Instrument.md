@@ -45,6 +45,12 @@ The following screenshots show an example of the "mobile" format **Instrument Am
 ![instamp2](https://github.com/jimomulloy/instrument/assets/2285093/9286289c-7b56-4a98-a7ec-f14d03e33fc9)
 ![instamp3](https://github.com/jimomulloy/instrument/assets/2285093/a1f9cd7d-3e66-4faa-a8cd-0386e73bdce8)
 
+
+## Example 
+
+Input: [Bird Song WAV file](https://github.com/jimomulloy/instrument/audio/XC128838 - Common Blackbird - Turdus merula merula.mp3)
+Output: 
+
 ## Modules
 
 ### Top level block diagram view of Subsystem modules:
