@@ -54,6 +54,24 @@ The following screenshot shows an example view of some of the AWS Amplify Consol
 ![image](https://github.com/jimomulloy/instrument/assets/2285093/65056521-e467-4815-8159-9a1e0201e8d9)
 
 
+
+## Example WAV to MIDI transformations
+
+Input: **Bird Song WAV file**
+
+https://github.com/jimomulloy/instrument/assets/2285093/8a473a45-1dbe-4854-a305-d638e797caf4
+
+
+Output: **MIDI Voice Tracks**
+
+https://github.com/jimomulloy/instrument/assets/2285093/7631fe3f-7032-48d7-aafa-5409009008a3
+
+Output: **MIDI Ensemble Tracks**
+
+https://github.com/jimomulloy/instrument/assets/2285093/f3b4b8e7-766d-459b-b20c-5d07fc904e8c
+
+
+
 # Components
 
 # Technology
