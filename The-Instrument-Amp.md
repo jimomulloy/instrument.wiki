@@ -6,15 +6,16 @@
 
 # Introduction
 
-The "Instrument Amp" is an extension to [The Instrument Project](https://github.com/jimomulloy/instrument/wiki/The-Instrument) with the aim of delivering some of that functionality as a web application backed by services on the cloud.
+The "Instrument Amp" is an extension of the [The Instrument Project](https://github.com/jimomulloy/instrument/wiki/The-Instrument) and aims to deliver some of that Audio processing functionality to internet users as a web application backed by services on the cloud.
 
 The server side functionality is implemented as an AWS Cloud based system within the [instrument-aws](https://github.com/jimomulloy/instrument/tree/main/instrument-aws) maven sub module of the **instrument** project.
 
-The client side is built with the AWS Amplify services and provides a React Javascript based browser application that delivers Authenticated access to the backend system. ASW Amplify services include a Cognito based User registration and access control sub system. 
+An additional github project, [instrumentamper](https://github.com/jimomulloy/instrumentamper) provides the client side web app. This is implemented as an AWS Amplify based React Javascript web browser application to deliver Authenticated access to the backend system. AWS Amplify services include a Cognito based User registration and access control sub system. 
 
-AWS Amplify with its "Console" also provides the basis for a CDN int delivery and int with GIthub to proc a simep lCD/CI build and deploy on comit piepline wht the AW ampi console dpeloy on build
+The AWS Amplify **Console** is used to configure a simple CI/CD process to trigger a build and deploy pipeline on Github project main branch commit.
+The Console is also used to configure CDN and Route53 internet domain resistration and web content delivery.
 
-The web app interacts with an AWS S3 object store which in turn genrt eventsd that trigger actions on a Lambda function that makes calls to the instrument core library functions. Input and output Media files are persisted on the S3 store.
+The web app interacts with an AWS S3 object store which in turn generates event that trigger actions on a Lambda function that makes calls into the **instrument** core library functions. Input and output Media files are persisted on the S3 store.
 
 Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the server side implementation. 
 
