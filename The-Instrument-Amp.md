@@ -44,9 +44,11 @@ The following screenshots show an example of the "mobile" format **Instrument Am
 ![instamp3](https://github.com/jimomulloy/instrument/assets/2285093/a1f9cd7d-3e66-4faa-a8cd-0386e73bdce8)
 
 The following screenshot shows an example view of some of the Media files within the **Instrument Amp**'s AWS S3 store.
+
 ![image](https://github.com/jimomulloy/instrument/assets/2285093/c33703d8-736c-40f6-9910-ec4cd9d012d1)
 
-The following screenshot shows an example view of some of the AWS Amplify Console CD status for the **Instrument Amp** project
+The following screenshot shows an example view of some of the AWS Amplify Console CD status for the **Instrument Amp** project.
+
 ![image](https://github.com/jimomulloy/instrument/assets/2285093/65056521-e467-4815-8159-9a1e0201e8d9)
 
 
