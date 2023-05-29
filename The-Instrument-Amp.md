@@ -22,3 +22,7 @@ The overall design pattern of "perception, "thought" and "action" playfully mode
 
 ![20230524_144242605](https://github.com/jimomulloy/instrument/assets/2285093/a47b47f2-2e88-419c-8966-ff578b85d427)
 
+
+# Components
+
+# Technology
