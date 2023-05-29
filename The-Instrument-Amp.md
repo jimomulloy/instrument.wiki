@@ -28,19 +28,25 @@ Please refer to the project [Instrument Amp Project README](https://github.com/j
 
 For more details on design of the Audio processing functiolality please see [The Instrument Design](https://github.com/jimomulloy/instrument/wiki/The-Instrument#design)
 
-The follow diagram illustrates the architecture of AWS Cloud service based components.
+The following diagram illustrates the Architecture of the AWS Cloud services based components.
 
+
+![InstrumentAmpAWS drawio](https://github.com/jimomulloy/instrument/assets/2285093/0998acaf-49d6-4106-a982-72c45263a3d8)
 
 
 
 ## Screen shots
 
+The following screenshots show the "mobile" format web page.
+
 ![instamp1](https://github.com/jimomulloy/instrument/assets/2285093/cbf57f81-4025-4d4a-9f8a-44318e9be82d)
 ![instamp2](https://github.com/jimomulloy/instrument/assets/2285093/9286289c-7b56-4a98-a7ec-f14d03e33fc9)
 ![instamp3](https://github.com/jimomulloy/instrument/assets/2285093/a1f9cd7d-3e66-4faa-a8cd-0386e73bdce8)
 
+The following screenshot shows an example view of some of the Media files within the **Instrument Amp**'s AWS S3 store.
 ![image](https://github.com/jimomulloy/instrument/assets/2285093/c33703d8-736c-40f6-9910-ec4cd9d012d1)
 
+The following screenshot shows an example view of some of the AWS Amplify Console CD status for the **Instrument Amp** project
 ![image](https://github.com/jimomulloy/instrument/assets/2285093/65056521-e467-4815-8159-9a1e0201e8d9)
 
 
