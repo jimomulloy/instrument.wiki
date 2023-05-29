@@ -19,7 +19,7 @@ The web app interacts with an AWS S3 object store which in turn generates event 
 
 Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the server side implementation. 
 
-Please refer to the project [Instrument Project README](https://github.com/jimomulloy/instrument#readme) and code for more details on technical aspects of the web app implementation. 
+Please refer to the project [Instrument Amp Project README](https://github.com/jimomulloy/instrumentamper#readme) and code for more details on technical aspects of the web app implementation. 
 
 
 # Design
