@@ -24,7 +24,7 @@ To support my job search I have been reinforcing my Java dev skills by home work
 
 This also gives me the opportunity to work, beyond any specific business constraint, in as creative and playful way as I wish.
 
-To this end I have been working on this so called [**instrument** project](https://github.com/jimomulloy/instrument/wiki/The-Instrument) - as described in the pages below.
+To this end I have been working on the [**instrument**](https://github.com/jimomulloy/instrument/wiki/The-Instrument) project - as described in the WIKI pages below.
 
 I hope this provides any potential employers with some sort of demonstration of my ongoing interests and skills in the field of Java development.
 
